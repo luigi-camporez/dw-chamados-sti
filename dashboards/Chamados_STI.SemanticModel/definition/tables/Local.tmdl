@@ -1,0 +1,121 @@
+/// Dimensão Local: Campus › Prédio, com a posição de cada prédio no mapa do campus.
+table Local
+	lineageTag: 857734f5-d8a7-5da8-8ad4-6b41e86b3ad5
+
+	column sk_local
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 06553b5f-4801-5044-b077-2f712ad37c58
+		summarizeBy: none
+		sourceColumn: sk_local
+
+		annotation SummarizationSetBy = User
+
+	column 'ID Prédio'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 43aa7f9e-5585-5065-9daf-d2396439e9b2
+		summarizeBy: none
+		sourceColumn: id_predio
+
+		annotation SummarizationSetBy = User
+
+	column Campus
+		dataType: string
+		lineageTag: 20110081-59a6-5364-989a-a9a1818283aa
+		summarizeBy: none
+		sourceColumn: campus
+
+		annotation SummarizationSetBy = User
+
+	column 'Prédio'
+		dataType: string
+		lineageTag: 0c181311-1974-5d06-85de-304056e27649
+		summarizeBy: none
+		sourceColumn: predio
+
+		annotation SummarizationSetBy = User
+
+	column Latitude
+		dataType: double
+		dataCategory: Latitude
+		formatString: 0.0000000
+		lineageTag: bea51b70-752f-4cb4-a3e3-0373f0f1c979
+		summarizeBy: none
+		sourceColumn: latitude
+
+		annotation SummarizationSetBy = User
+
+	column Longitude
+		dataType: double
+		dataCategory: Longitude
+		formatString: 0.0000000
+		lineageTag: a674b2c5-ed78-4bfc-a782-6b3a3e717b08
+		summarizeBy: none
+		sourceColumn: longitude
+
+		annotation SummarizationSetBy = User
+
+	column 'Área do Campus'
+		dataType: string
+		lineageTag: 30342070-53b8-485e-956b-76a930c36906
+		summarizeBy: none
+		sourceColumn: area_campus
+
+		annotation SummarizationSetBy = User
+
+	column 'Fonte da Posição'
+		dataType: string
+		isHidden
+		lineageTag: 81407bb0-836f-433b-a09d-7cb92c84e209
+		summarizeBy: none
+		sourceColumn: fonte_posicao
+
+		annotation SummarizationSetBy = User
+
+	/// Posição horizontal do prédio na imagem do mapa (pixels, 0 a 1608).
+	column 'Mapa X'
+		dataType: double
+		isHidden
+		lineageTag: dc1cc52a-f9c4-429a-967a-742d2a375303
+		summarizeBy: none
+		sourceColumn: mapa_x
+
+		annotation SummarizationSetBy = User
+
+	/// Posição vertical do prédio na imagem do mapa (pixels, 0 a 1200, origem embaixo).
+	column 'Mapa Y'
+		dataType: double
+		isHidden
+		lineageTag: 7dddd328-d198-403f-8713-fed890730a51
+		summarizeBy: none
+		sourceColumn: mapa_y
+
+		annotation SummarizationSetBy = User
+
+	hierarchy 'Campus › Prédio'
+		lineageTag: abbaf67e-4b29-55fd-bc51-52ea3e75a523
+
+		level Campus
+			lineageTag: 72643b3d-e863-5955-ab1c-fcd4217e54e6
+			column: Campus
+
+		level 'Prédio'
+			lineageTag: 11bddc16-24b1-5a3f-a3da-7d82d27c7a5d
+			column: 'Prédio'
+
+	partition Local = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dim_local.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    NomesLimpos = Table.TransformColumnNames(Cabecalhos, each Text.Trim(Text.Replace(_, Character.FromNumber(65279), ""))),
+				    Vazios = Table.TransformColumns(NomesLimpos, {}, each if _ = "" then null else _),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"sk_local", Int64.Type}, {"id_predio", Int64.Type}, {"campus", type text}, {"predio", type text}, {"latitude", type number}, {"longitude", type number}, {"area_campus", type text}, {"fonte_posicao", type text}, {"mapa_x", type number}, {"mapa_y", type number}}, "pt-BR")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

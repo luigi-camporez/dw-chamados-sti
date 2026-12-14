@@ -1,0 +1,63 @@
+/// Dimensão Status e situação do chamado.
+table Status
+	lineageTag: 5aa68a29-b310-5372-9e7c-331d113ca9c4
+
+	column sk_status
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 2ace2868-82fd-55d1-aff3-cf5579011cf9
+		summarizeBy: none
+		sourceColumn: sk_status
+
+		annotation SummarizationSetBy = User
+
+	column 'ID Status'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: f0105c2b-f61b-5012-a939-a41ab3e01db1
+		summarizeBy: none
+		sourceColumn: id_status
+
+		annotation SummarizationSetBy = User
+
+	column Status
+		dataType: string
+		lineageTag: 929fa017-e9a8-5b6f-8b35-6c3cd842fe3d
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = User
+
+	column 'Situação'
+		dataType: string
+		lineageTag: 098a88e5-3575-53a7-9ed6-74fd2d884f5d
+		summarizeBy: none
+		sourceColumn: situacao
+
+		annotation SummarizationSetBy = User
+
+	column 'Status Final'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 446b813b-858b-51b7-a5aa-b6d8fb89422c
+		summarizeBy: none
+		sourceColumn: flag_final
+
+		annotation SummarizationSetBy = User
+
+	partition Status = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dim_status.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    NomesLimpos = Table.TransformColumnNames(Cabecalhos, each Text.Trim(Text.Replace(_, Character.FromNumber(65279), ""))),
+				    Vazios = Table.TransformColumns(NomesLimpos, {}, each if _ = "" then null else _),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"sk_status", Int64.Type}, {"id_status", Int64.Type}, {"status", type text}, {"situacao", type text}, {"flag_final", Int64.Type}}, "pt-BR")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

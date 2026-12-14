@@ -1,0 +1,33 @@
+﻿sk_categoria;id_problema;problema;area;prioridade;sla_minutos;sla_descricao
+-1;;Não informado;Não informado;Não informado;;N/A
+1;1;Sem acesso a internet;Rede;Alta;180;3 horas
+2;2;Manutenção;Laboratórios;Alta;4320;3 dias
+3;3;Instalação de impressora;Manutenção;Normal;1440;24 horas
+4;4;Problemas ao imprimir;Manutenção;Normal;720;12 horas
+5;5;Computador infectado por vírus;Manutenção;Normal;1440;24 horas
+6;6;Problemas no computador;Manutenção;Normal;1440;24 horas
+7;7;Consultoria;Suporte;Normal;4320;3 dias
+8;8;Troca de Tonner;Impressoras;Normal;1440;24 horas
+9;9;Manutenção de impressora;Impressoras;Alta;2880;2 dias
+10;10;Manutenção de projetor (Suspendido);Manutenção;Normal;4320;3 dias
+11;13;Telefonia;Manutenção;Normal;4320;3 dias
+12;14;Computador não liga;Manutenção;Normal;2880;2 dias
+13;15;Instalação do SIE;Suporte;Normal;180;3 horas
+14;16;Dúvidas gerais;Suporte;Normal;1440;24 horas
+15;17;Ponto de rede inoperante;Rede;Normal;60;1 hora
+16;18;Cadastrar equipamento em rede sem fio;Rede;Normal;4320;3 dias
+17;19;Troca da unidade de imagem;Impressoras;Normal;1440;24 horas
+18;20;Instalação de programas;Suporte;Normal;1440;24 horas
+19;21;Instalação do Pergamum;Suporte;Normal;1440;24 horas
+20;22;Outros;Rede;Normal;180;3 horas
+21;23;Outros equipamentos de Informática;Manutenção;Normal;720;12 horas
+22;24;Configurar pasta compartilhada;Suporte;Normal;180;3 horas
+23;25;Nobreak;Manutenção;Normal;4320;3 dias
+24;26;Acesso aos sistemas administrativos;Suporte;Normal;30;30 minutos
+25;27;Instalação de Computador;Suporte;Normal;60;1 hora
+26;28;Configurar impressora compartilhada;Impressoras;Normal;4320;3 dias
+27;29;Computador na garantia;Manutenção;Normal;43200;1 mês
+28;30;Garantia computador Positivo D6200;Manutenção;Normal;20160;2 semanas
+29;31;Funcionalidades de gestão administrativa;Suporte;Alta;25;25 minutos
+30;32;Formatação de Computador;Manutenção;Normal;25;25 minutos
+31;33;Manutenção do VOIP;Suporte;Alta;240;4 horas

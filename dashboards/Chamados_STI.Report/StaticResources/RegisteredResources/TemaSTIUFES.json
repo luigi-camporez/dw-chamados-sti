@@ -1,0 +1,19 @@
+{
+  "name": "STI UFES",
+  "dataColors": [
+    "#1F2A5C",
+    "#D9692B",
+    "#0F7A6B",
+    "#3CC1AE",
+    "#8A94B8",
+    "#E2A46C",
+    "#5B6280",
+    "#B8C0DA"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1B2140",
+  "tableAccent": "#1F2A5C",
+  "good": "#0F7A6B",
+  "neutral": "#E2A46C",
+  "bad": "#D9692B"
+}

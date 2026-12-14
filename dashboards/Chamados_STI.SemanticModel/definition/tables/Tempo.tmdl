@@ -1,0 +1,172 @@
+/// Dimensão Tempo com feriados nacionais e calendário acadêmico (papéis: abertura, 1ª resposta, encerramento).
+table Tempo
+	lineageTag: ea10f252-093e-526d-93a8-caf01ffb8f2c
+
+	column sk_tempo
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 82e33afb-acb0-5062-919b-7f0d094a100c
+		summarizeBy: none
+		sourceColumn: sk_tempo
+
+		annotation SummarizationSetBy = User
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: c5c2ff06-7ff7-5a48-ab5a-7ce322f60606
+		summarizeBy: none
+		sourceColumn: data
+
+		annotation SummarizationSetBy = User
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 8bcbe65d-e383-5da3-9947-63f60b18dd61
+		summarizeBy: none
+		sourceColumn: ano
+
+		annotation SummarizationSetBy = User
+
+	column Semestre
+		dataType: int64
+		formatString: 0
+		lineageTag: a3ebe5de-76f8-5d0a-af7d-b5f887455721
+		summarizeBy: none
+		sourceColumn: semestre
+
+		annotation SummarizationSetBy = User
+
+	column Trimestre
+		dataType: int64
+		formatString: 0
+		lineageTag: 22368515-a8d1-5eca-8772-ff4aa695d9e9
+		summarizeBy: none
+		sourceColumn: trimestre
+
+		annotation SummarizationSetBy = User
+
+	column 'Mês Nº'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 8a0c8060-0840-5df9-863f-80ebefc989ae
+		summarizeBy: none
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = User
+
+	column 'Mês'
+		dataType: string
+		lineageTag: 4377bb7c-2832-5527-8fb5-257b024c1995
+		summarizeBy: none
+		sourceColumn: nome_mes
+		sortByColumn: 'Mês Nº'
+
+		annotation SummarizationSetBy = User
+
+	column 'Ano-Mês'
+		dataType: string
+		lineageTag: ab7258ea-d3c3-56cd-a738-63add0d547b6
+		summarizeBy: none
+		sourceColumn: ano_mes
+
+		annotation SummarizationSetBy = User
+
+	column Dia
+		dataType: int64
+		formatString: 0
+		lineageTag: d96a574a-35e3-5dc8-9613-c6dc5e221a98
+		summarizeBy: none
+		sourceColumn: dia
+
+		annotation SummarizationSetBy = User
+
+	column 'Dia da Semana Nº'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 6eae1226-80c6-5e5b-a036-a9e26c37e0e5
+		summarizeBy: none
+		sourceColumn: dia_semana
+
+		annotation SummarizationSetBy = User
+
+	column 'Dia da Semana'
+		dataType: string
+		lineageTag: 002b7f85-cd84-5140-a72f-f7727908a578
+		summarizeBy: none
+		sourceColumn: nome_dia_semana
+		sortByColumn: 'Dia da Semana Nº'
+
+		annotation SummarizationSetBy = User
+
+	column 'Fim de Semana'
+		dataType: int64
+		formatString: 0
+		lineageTag: 10fc0720-cdcc-5734-bbde-698eb8a655d5
+		summarizeBy: none
+		sourceColumn: fim_de_semana
+
+		annotation SummarizationSetBy = User
+
+	column 'Feriado?'
+		dataType: int64
+		formatString: 0
+		lineageTag: 66c16793-fc43-5f7c-ac1e-6d80ca4e523d
+		summarizeBy: none
+		sourceColumn: flag_feriado
+
+		annotation SummarizationSetBy = User
+
+	column Feriado
+		dataType: string
+		lineageTag: 459856c1-46ff-5625-9b50-07fb28e0912f
+		summarizeBy: none
+		sourceColumn: feriado
+
+		annotation SummarizationSetBy = User
+
+	column 'Dia Útil'
+		dataType: int64
+		formatString: 0
+		lineageTag: b7e9ac55-42a1-5be4-8dfa-48693b4e340f
+		summarizeBy: none
+		sourceColumn: dia_util
+
+		annotation SummarizationSetBy = User
+
+	column 'Período Acadêmico'
+		dataType: string
+		lineageTag: 5760fd40-372a-5e90-91ca-cb8d3fda3fcb
+		summarizeBy: none
+		sourceColumn: periodo_academico
+
+		annotation SummarizationSetBy = User
+
+	hierarchy 'Calendário'
+		lineageTag: a163f040-28b3-549f-be84-e7c866429ea2
+
+		level Ano
+			lineageTag: bd55671f-7c0e-5510-b5b5-07e1f91bc51e
+			column: Ano
+
+		level 'Mês'
+			lineageTag: 19521054-1767-5020-af51-cb1212c3b74e
+			column: 'Mês'
+
+	partition Tempo = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dim_tempo.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    NomesLimpos = Table.TransformColumnNames(Cabecalhos, each Text.Trim(Text.Replace(_, Character.FromNumber(65279), ""))),
+				    Vazios = Table.TransformColumns(NomesLimpos, {}, each if _ = "" then null else _),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"sk_tempo", Int64.Type}, {"data", type date}, {"ano", Int64.Type}, {"semestre", Int64.Type}, {"trimestre", Int64.Type}, {"mes", Int64.Type}, {"nome_mes", type text}, {"ano_mes", type text}, {"dia", Int64.Type}, {"dia_semana", Int64.Type}, {"nome_dia_semana", type text}, {"fim_de_semana", Int64.Type}, {"flag_feriado", Int64.Type}, {"feriado", type text}, {"dia_util", Int64.Type}, {"periodo_academico", type text}}, "pt-BR")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

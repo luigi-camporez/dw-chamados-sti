@@ -1,0 +1,28 @@
+﻿sk_local;id_predio;campus;predio;latitude;longitude;area_campus;fonte_posicao;mapa_x;mapa_y
+-1;;Não informado;Não informado;;;Sem posição no mapa;;;
+1;1;Alegre;Prédio Central;-20,7621458;-41,536037;Sede;Mapa do Campus Alegre (UFES), marcador Prédio Central;750,4;416,8
+2;2;Alegre;Administrativo;-20,7618047;-41,5355891;Sede;Mapa do Campus Alegre (UFES), marcador Administração do Campus;930,9;562,7
+3;3;Alegre;Departamental I;-20,7621098;-41,5353798;Sede;Aproximada: média dos departamentos de Eng. de Alimentos, Eng. Rural e Biologia;1015,2;432,2
+4;4;Alegre;Departamental II;-20,7624284;-41,535607;Sede;Aproximada: média dos departamentos de Farmácia e Nutrição, Med. Veterinária e Matemática;923,6;295,9
+5;5;Alegre;REUNI;-20,7611376;-41,5358788;Sede;Mapa do Campus Alegre (UFES), marcador Reuni;814,1;848,2
+6;6;Alegre;NUDEMAFI;-20,7619928;-41,5366566;Sede;Mapa do Campus Alegre (UFES), marcador NUDEMAFI;500,7;482,2
+7;7;Alegre;Castelinho;-20,7616367;-41,5353531;Sede;Mapa do Campus Alegre (UFES), marcador SASAS - Castelinho;1025,9;634,6
+8;8;Alegre;Almoxarifado;-20,7618925;-41,5351519;Sede;Mapa do Campus Alegre (UFES), marcador Almoxarifado;1107,0;525,2
+9;9;Alegre;Restaurante Universitário;-20,76266;-41,5360237;Sede;Mapa do Campus Alegre (UFES), marcador Restaurante Universitário (RU);755,7;196,8
+10;10;Alegre;Prédio Novo (Ciclo Básico);-20,7611827;-41,5367076;Sede;Mapa do Campus Alegre (UFES), marcador Prédio Novo / Laboratorial;480,2;828,9
+11;11;Alegre;Biotecnologia;-20,7615489;-41,5367425;Sede;Mapa do Campus Alegre (UFES), marcador Biotecnologia;466,1;672,2
+12;12;Alegre;Engenharia de Alimentos;-20,7607137;-41,5369892;Sede;Mapa do Campus Alegre (UFES), marcador Engenharia de Alimentos e Nutrição;366,7;1029,6
+13;13;Alegre;Geologia;-20,7603902;-41,5366781;Sede;Mapa do Campus Alegre (UFES), marcador Geologia;492,1;1168,0
+14;14;Alegre;Biblioteca;-20,7615338;-41,5357205;Sede;Mapa do Campus Alegre (UFES), marcador Biblioteca;877,9;678,6
+15;15;Alegre;Pós-Graduação;-20,7612881;-41,5355542;Sede;Mapa do Campus Alegre (UFES), marcador Prédio da Pós;944,9;783,8
+16;16;Alegre;CREAD;;;Sem posição no mapa;;;
+17;17;Alegre;Tijolinho;-20,7618223;-41,5367076;Sede;Mapa do Campus Alegre (UFES), marcador Produção Vegetal - Tijolinho;480,2;555,2
+18;18;Alegre;Laboratorial Chichiu;-20,7620932;-41,5365359;Sede;Mapa do Campus Alegre (UFES), marcador Chichiu;549,4;439,3
+19;19;Alegre;LTA;;;Sem posição no mapa;;;
+20;20;Alegre;Laboratório Anatômico;-20,7608893;-41,5368846;Sede;Mapa do Campus Alegre (UFES), marcador Anatomia Animal;408,9;954,4
+21;21;Alegre;Planta Piloto - Área Experimental de Rive;-20,7512882;-41,4889401;Área Experimental de Rive;Aproximada: ponto geral da Área de Rive;1462,0;996,0
+22;22;Alegre;Nedtec;;;Sem posição no mapa;;;
+23;23;Alegre;Hovet - Área Experimental de Rive;-20,7515365;-41,4887255;Área Experimental de Rive;Mapa do Campus Alegre (UFES), marcador HOVET - Gerência e Secretaria;1290,0;1004,0
+24;24;Alegre;Guarita Polícia Militar;;;Sem posição no mapa;;;
+25;25;Alegre;NEBES;;;Sem posição no mapa;;;
+26;26;Alegre;Almoxarifado de Reagentes Controlados;;;Sem posição no mapa;;;

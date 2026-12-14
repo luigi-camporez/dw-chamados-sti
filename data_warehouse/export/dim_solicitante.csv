@@ -1,0 +1,775 @@
+﻿sk_solicitante;id_usuario;usuario;perfil_usuario;id_setor;setor;centro
+-1;;Não informado;N/A;;Não informado;Não informado
+1;52;Bella Monteiro;Comum;28;Biblioteca;CASES
+2;63;Carolina Novais;Comum;28;Biblioteca;CASES
+3;79;Gabriela Casa Grande;Comum;28;Biblioteca;CASES
+4;168;Gabrielly Vieira;Administrador;28;Biblioteca;CASES
+5;622;Helena Freitas;Comum;28;Biblioteca;CASES
+6;597;Isaac Andrade;Comum;28;Biblioteca;CASES
+7;591;Luísa Caldeira;Comum;28;Biblioteca;CASES
+8;588;Vicente Carvalho;Comum;28;Biblioteca;CASES
+9;161;Vinicius da Mota;Comum;28;Biblioteca;CASES
+10;590;Yan das Neves;Comum;28;Biblioteca;CASES
+11;7;Yasmin Porto;Operador;28;Biblioteca;CASES
+12;35;Bruno da Paz;Comum;42;Coordenação de Licitação Setorial Sul;CASES
+13;670;Gael Martins;Comum;42;Coordenação de Licitação Setorial Sul;CASES
+14;556;Arthur Cunha;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+15;560;Benício Barros;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+16;641;Breno Fogaça;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+17;35;Bruno da Paz;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+18;179;Bárbara Abreu;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+19;72;Caio Porto;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+20;102;Enzo Gabriel Castro;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+21;613;Gael Monteiro;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+22;642;Júlia Santos;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+23;105;Lunna Nogueira;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+24;558;Mathias Caldeira;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+25;109;Pedro Henrique Macedo;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+26;632;Ravi Sampaio;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+27;9;Sara Silva;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+28;25;Stephany Farias;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+29;554;Vitor Hugo Peixoto;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+30;585;Yasmin Moura;Comum;3;DIS - Diretoria de Infraestrutura Setorial Sul;CASES
+31;567;Ana Lívia da Conceição;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+32;655;Brenda da Luz;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+33;686;Breno Andrade;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+34;35;Bruno da Paz;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+35;56;Bárbara Dias;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+36;555;Catarina da Mata;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+37;670;Gael Martins;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+38;548;Guilherme Sales;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+39;357;Isabelly Sales;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+40;559;Kamilly Castro;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+41;602;Larissa Freitas;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+42;54;Laura Andrade;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+43;175;Leonardo Pimenta;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+44;575;Luan Rios;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+45;550;Luara Mendonça;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+46;61;Luara Monteiro;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+47;571;Lucas Gabriel Azevedo;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+48;135;Marcos Vinicius Câmara;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+49;16;Maria Abreu;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+50;633;Matheus Gonçalves;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+51;708;Maya Jesus;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+52;20;Melina Sá;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+53;160;Murilo Ramos;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+54;109;Pedro Henrique Macedo;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+55;88;Pedro Lucas Siqueira;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+56;140;Pietra Siqueira;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+57;9;Sara Silva;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+58;97;Vitor Gabriel Teixeira;Comum;25;DSAS - Diretoria de Suporte Administrativo Setorial Sul;CASES
+59;686;Breno Andrade;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+60;56;Bárbara Dias;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+61;26;Davi Lucas Lopes;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+62;168;Gabrielly Vieira;Administrador;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+63;580;Guilherme Oliveira;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+64;6;Isabela Jesus;Administrador;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+65;644;João Aragão;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+66;570;Juan Pimenta;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+67;575;Luan Rios;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+68;550;Luara Mendonça;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+69;61;Luara Monteiro;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+70;571;Lucas Gabriel Azevedo;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+71;708;Maya Jesus;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+72;160;Murilo Ramos;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+73;720;Olívia Mendes;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+74;9;Sara Silva;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+75;673;Sarah Silveira;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+76;336;Valentina Campos;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+77;97;Vitor Gabriel Teixeira;Comum;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+78;7;Yasmin Porto;Operador;30;DSGS - Diretoria de Suporte à Gestão Setorial Sul;CASES
+79;181;Ayla Rodrigues;Comum;32;Gerência de Áreas Experimentais;CASES
+80;606;Carlos Eduardo Aparecida;Comum;32;Gerência de Áreas Experimentais;CASES
+81;608;Daniel da Paz;Comum;32;Gerência de Áreas Experimentais;CASES
+82;60;Lavínia Novaes;Comum;32;Gerência de Áreas Experimentais;CASES
+83;138;Maria Luiza Castro;Comum;32;Gerência de Áreas Experimentais;CASES
+84;168;Gabrielly Vieira;Administrador;31;Protocolos;CASES
+85;160;Murilo Ramos;Comum;31;Protocolos;CASES
+86;154;Rafaela Vasconcelos;Comum;31;Protocolos;CASES
+87;603;Felipe da Cruz;Comum;29;Restaurante Universitário;CASES
+88;100;José Pedro Castro;Comum;29;Restaurante Universitário;CASES
+89;690;Miguel Silva;Comum;29;Restaurante Universitário;CASES
+90;22;Nicole da Conceição;Comum;29;Restaurante Universitário;CASES
+91;88;Pedro Lucas Siqueira;Comum;29;Restaurante Universitário;CASES
+92;154;Rafaela Vasconcelos;Comum;29;Restaurante Universitário;CASES
+93;705;Rebeca Martins;Comum;29;Restaurante Universitário;CASES
+94;704;Sabrina Alves;Comum;29;Restaurante Universitário;CASES
+95;161;Vinicius da Mota;Comum;29;Restaurante Universitário;CASES
+96;11;Alexia Santos;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+97;167;Bianca Costela;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+98;153;Carlos Eduardo Abreu;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+99;669;Eduardo da Paz;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+100;79;Gabriela Casa Grande;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+101;168;Gabrielly Vieira;Administrador;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+102;4;Gael Pereira;Administrador;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+103;685;Isabelly Novais;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+104;23;João Vitor Abreu;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+105;108;João Vitor Sá;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+106;683;Laura Ramos;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+107;76;Lavínia Oliveira;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+108;92;Luiz Miguel Monteiro;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+109;105;Lunna Nogueira;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+110;677;Maria Cecília Rocha;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+111;109;Pedro Henrique Macedo;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+112;46;Stella da Paz;Comum;21;SASAS - Seção de Atenção à Saúde e Assistência Social;CASES
+113;583;Davi Miguel Borges;Comum;19;SGP - Setor de Gestão de Pessoas;CASES
+114;575;Luan Rios;Comum;19;SGP - Setor de Gestão de Pessoas;CASES
+115;550;Luara Mendonça;Comum;19;SGP - Setor de Gestão de Pessoas;CASES
+116;61;Luara Monteiro;Comum;19;SGP - Setor de Gestão de Pessoas;CASES
+117;9;Sara Silva;Comum;19;SGP - Setor de Gestão de Pessoas;CASES
+118;2;Apollo Moura;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+119;556;Arthur Cunha;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+120;8;Arthur Gabriel Nogueira;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+121;563;Diego Pastor;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+122;628;Elisa Moura;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+123;79;Gabriela Casa Grande;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+124;168;Gabrielly Vieira;Administrador;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+125;4;Gael Pereira;Administrador;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+126;5;Juan Casa Grande;Administrador;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+127;635;Larissa Cirino;Administrador;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+128;159;Lavínia da Mata;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+129;1;Manuela Almeida;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+130;13;Marcela Cardoso;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+131;574;Maysa Vargas;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+132;177;Natália Silva;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+133;88;Pedro Lucas Siqueira;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+134;666;Rodrigo Caldeira;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+135;3;Stephany Siqueira;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+136;576;Theo Correia;Administrador;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+137;14;Théo Vargas;Comum;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+138;699;Vitor Nunes;Administrador;1;STIS - Seção de Tecnologia da Informação Setorial Sul;CASES
+139;24;Alícia Fonseca;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+140;38;Davi Garcia;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+141;146;Diego da Mota;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+142;106;Emanuelly Cardoso;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+143;41;Gael Henrique da Cruz;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+144;580;Guilherme Oliveira;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+145;671;Helena Duarte;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+146;40;Hellena Duarte;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+147;42;Hellena Sampaio;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+148;552;Leonardo Martins;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+149;15;Liam Novais;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+150;571;Lucas Gabriel Azevedo;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+151;176;Luna Barros;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+152;16;Maria Abreu;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+153;51;Maria Júlia da Luz;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+154;20;Melina Sá;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+155;152;Sophie Gonçalves;Comum;20;SUGrad - Secretaria Única de Graduação;CASES
+156;619;Brenda Duarte;Comum;2;Setor de Engenharia;CASES
+157;179;Bárbara Abreu;Comum;2;Setor de Engenharia;CASES
+158;72;Caio Porto;Comum;2;Setor de Engenharia;CASES
+159;689;Davi Mendonça;Comum;2;Setor de Engenharia;CASES
+160;102;Enzo Gabriel Castro;Comum;2;Setor de Engenharia;CASES
+161;613;Gael Monteiro;Comum;2;Setor de Engenharia;CASES
+162;4;Gael Pereira;Administrador;2;Setor de Engenharia;CASES
+163;642;Júlia Santos;Comum;2;Setor de Engenharia;CASES
+164;558;Mathias Caldeira;Comum;2;Setor de Engenharia;CASES
+165;109;Pedro Henrique Macedo;Comum;2;Setor de Engenharia;CASES
+166;702;Ravi da Costa;Comum;2;Setor de Engenharia;CASES
+167;97;Vitor Gabriel Teixeira;Comum;2;Setor de Engenharia;CASES
+168;554;Vitor Hugo Peixoto;Comum;2;Setor de Engenharia;CASES
+169;567;Ana Lívia da Conceição;Comum;22;Seção de Acompanhamento de Patrimônio;CASES
+170;63;Carolina Novais;Comum;22;Seção de Acompanhamento de Patrimônio;CASES
+171;670;Gael Martins;Comum;22;Seção de Acompanhamento de Patrimônio;CASES
+172;175;Leonardo Pimenta;Comum;22;Seção de Acompanhamento de Patrimônio;CASES
+173;571;Lucas Gabriel Azevedo;Comum;22;Seção de Acompanhamento de Patrimônio;CASES
+174;16;Maria Abreu;Comum;22;Seção de Acompanhamento de Patrimônio;CASES
+175;109;Pedro Henrique Macedo;Comum;22;Seção de Acompanhamento de Patrimônio;CASES
+176;35;Bruno da Paz;Comum;24;Seção de Contabilidade;CASES
+177;56;Bárbara Dias;Comum;24;Seção de Contabilidade;CASES
+178;555;Catarina da Mata;Comum;24;Seção de Contabilidade;CASES
+179;649;Ian Casa Grande;Comum;24;Seção de Contabilidade;CASES
+180;101;Kevin Ribeiro;Comum;24;Seção de Contabilidade;CASES
+181;54;Laura Andrade;Comum;24;Seção de Contabilidade;CASES
+182;1;Manuela Almeida;Comum;24;Seção de Contabilidade;CASES
+183;690;Miguel Silva;Comum;24;Seção de Contabilidade;CASES
+184;140;Pietra Siqueira;Comum;24;Seção de Contabilidade;CASES
+185;97;Vitor Gabriel Teixeira;Comum;24;Seção de Contabilidade;CASES
+186;567;Ana Lívia da Conceição;Comum;23;Seção de Materiais;CASES
+187;168;Gabrielly Vieira;Administrador;23;Seção de Materiais;CASES
+188;670;Gael Martins;Comum;23;Seção de Materiais;CASES
+189;97;Vitor Gabriel Teixeira;Comum;23;Seção de Materiais;CASES
+190;642;Júlia Santos;Comum;4;Seção de Transporte e Logística;CASES
+191;105;Lunna Nogueira;Comum;4;Seção de Transporte e Logística;CASES
+192;109;Pedro Henrique Macedo;Comum;4;Seção de Transporte e Logística;CASES
+193;585;Yasmin Moura;Comum;4;Seção de Transporte e Logística;CASES
+194;182;Ana Júlia Peixoto;Comum;16;Departamento de Agronomia;CCAE
+195;149;Ana Luiza Marques;Comum;16;Departamento de Agronomia;CCAE
+196;678;Anthony Viana;Comum;16;Departamento de Agronomia;CCAE
+197;206;Antonella Duarte;Comum;16;Departamento de Agronomia;CCAE
+198;318;Antônio Siqueira;Comum;16;Departamento de Agronomia;CCAE
+199;96;Asafe Borges;Comum;16;Departamento de Agronomia;CCAE
+200;148;Aurora Campos;Comum;16;Departamento de Agronomia;CCAE
+201;225;Bella Moreira;Comum;16;Departamento de Agronomia;CCAE
+202;272;Benjamim Barbosa;Comum;16;Departamento de Agronomia;CCAE
+203;69;Bento Barros;Comum;16;Departamento de Agronomia;CCAE
+204;703;Bruna da Luz;Comum;16;Departamento de Agronomia;CCAE
+205;606;Carlos Eduardo Aparecida;Comum;16;Departamento de Agronomia;CCAE
+206;258;Carlos Eduardo Machado;Comum;16;Departamento de Agronomia;CCAE
+207;114;Cauã Sales;Comum;16;Departamento de Agronomia;CCAE
+208;675;Clara Barbosa;Comum;16;Departamento de Agronomia;CCAE
+209;608;Daniel da Paz;Comum;16;Departamento de Agronomia;CCAE
+210;581;Daniela Cardoso;Comum;16;Departamento de Agronomia;CCAE
+211;29;Eduarda Novais;Comum;16;Departamento de Agronomia;CCAE
+212;106;Emanuelly Cardoso;Comum;16;Departamento de Agronomia;CCAE
+213;408;Enzo Peixoto;Comum;16;Departamento de Agronomia;CCAE
+214;124;Erick Oliveira;Comum;16;Departamento de Agronomia;CCAE
+215;66;Fernando da Cruz;Comum;16;Departamento de Agronomia;CCAE
+216;197;Gabriela da Cruz;Comum;16;Departamento de Agronomia;CCAE
+217;168;Gabrielly Vieira;Administrador;16;Departamento de Agronomia;CCAE
+218;4;Gael Pereira;Administrador;16;Departamento de Agronomia;CCAE
+219;243;Guilherme Macedo;Comum;16;Departamento de Agronomia;CCAE
+220;651;Heitor Monteiro;Comum;16;Departamento de Agronomia;CCAE
+221;119;Helena da Conceição;Comum;16;Departamento de Agronomia;CCAE
+222;42;Hellena Sampaio;Comum;16;Departamento de Agronomia;CCAE
+223;45;Henrique Oliveira;Comum;16;Departamento de Agronomia;CCAE
+224;351;Ian Moura;Comum;16;Departamento de Agronomia;CCAE
+225;5;Juan Casa Grande;Administrador;16;Departamento de Agronomia;CCAE
+226;60;Lavínia Novaes;Comum;16;Departamento de Agronomia;CCAE
+227;36;Leandro Vargas;Comum;16;Departamento de Agronomia;CCAE
+228;571;Lucas Gabriel Azevedo;Comum;16;Departamento de Agronomia;CCAE
+229;361;Luigi Pastor;Comum;16;Departamento de Agronomia;CCAE
+230;392;Luiz Otávio Vargas;Comum;16;Departamento de Agronomia;CCAE
+231;99;Luísa Moreira;Comum;16;Departamento de Agronomia;CCAE
+232;138;Maria Luiza Castro;Comum;16;Departamento de Agronomia;CCAE
+233;340;Mariah Monteiro;Comum;16;Departamento de Agronomia;CCAE
+234;120;Murilo da Cruz;Comum;16;Departamento de Agronomia;CCAE
+235;85;Natália Guerra;Comum;16;Departamento de Agronomia;CCAE
+236;668;Nicole Novaes;Comum;16;Departamento de Agronomia;CCAE
+237;201;Paulo Leão;Comum;16;Departamento de Agronomia;CCAE
+238;263;Ravi Lucca Teixeira;Comum;16;Departamento de Agronomia;CCAE
+239;746;Sarah Rocha;Comum;16;Departamento de Agronomia;CCAE
+240;375;Thales Cirino;Comum;16;Departamento de Agronomia;CCAE
+241;727;Valentim Albuquerque;Comum;16;Departamento de Agronomia;CCAE
+242;169;Beatriz Novais;Comum;17;Departamento de Ciências Florestais e da Madeira;CCAE
+243;94;Bernardo Silva;Comum;17;Departamento de Ciências Florestais e da Madeira;CCAE
+244;363;Daniela Macedo;Comum;17;Departamento de Ciências Florestais e da Madeira;CCAE
+245;252;Evelyn Cavalcante;Comum;17;Departamento de Ciências Florestais e da Madeira;CCAE
+246;229;Isabela Duarte;Comum;17;Departamento de Ciências Florestais e da Madeira;CCAE
+247;355;Julia Leão;Comum;17;Departamento de Ciências Florestais e da Madeira;CCAE
+248;90;Manuella Pereira;Operador;17;Departamento de Ciências Florestais e da Madeira;CCAE
+249;226;Mathias Azevedo;Comum;17;Departamento de Ciências Florestais e da Madeira;CCAE
+250;109;Pedro Henrique Macedo;Comum;17;Departamento de Ciências Florestais e da Madeira;CCAE
+251;154;Rafaela Vasconcelos;Comum;17;Departamento de Ciências Florestais e da Madeira;CCAE
+252;275;Yago Rodrigues;Comum;17;Departamento de Ciências Florestais e da Madeira;CCAE
+253;377;Anna Liz Barbosa;Comum;43;Departamento de Engenharia Química;CCAE
+254;347;Anthony Gabriel da Conceição;Comum;43;Departamento de Engenharia Química;CCAE
+255;623;Brayan Ferreira;Comum;43;Departamento de Engenharia Química;CCAE
+256;367;Isabel Aparecida;Comum;43;Departamento de Engenharia Química;CCAE
+257;637;José Martins;Comum;43;Departamento de Engenharia Química;CCAE
+258;156;Luan da Mota;Comum;43;Departamento de Engenharia Química;CCAE
+259;417;Alexandre Barros;Comum;9;Departamento de Engenharia Rural;CCAE
+260;24;Alícia Fonseca;Comum;9;Departamento de Engenharia Rural;CCAE
+261;158;Ana Beatriz Gonçalves;Comum;9;Departamento de Engenharia Rural;CCAE
+262;281;Ana Laura da Rocha;Comum;9;Departamento de Engenharia Rural;CCAE
+263;567;Ana Lívia da Conceição;Comum;9;Departamento de Engenharia Rural;CCAE
+264;377;Anna Liz Barbosa;Comum;9;Departamento de Engenharia Rural;CCAE
+265;347;Anthony Gabriel da Conceição;Comum;9;Departamento de Engenharia Rural;CCAE
+266;8;Arthur Gabriel Nogueira;Comum;9;Departamento de Engenharia Rural;CCAE
+267;180;Beatriz Aragão;Comum;9;Departamento de Engenharia Rural;CCAE
+268;623;Brayan Ferreira;Comum;9;Departamento de Engenharia Rural;CCAE
+269;233;Breno Porto;Comum;9;Departamento de Engenharia Rural;CCAE
+270;572;Cauã Guerra;Comum;9;Departamento de Engenharia Rural;CCAE
+271;151;Dante Pires;Comum;9;Departamento de Engenharia Rural;CCAE
+272;86;Dante Ribeiro;Comum;9;Departamento de Engenharia Rural;CCAE
+273;568;Diego da Mata;Comum;9;Departamento de Engenharia Rural;CCAE
+274;348;Eduardo Sales;Comum;9;Departamento de Engenharia Rural;CCAE
+275;589;Enrico Cassiano;Comum;9;Departamento de Engenharia Rural;CCAE
+276;66;Fernando da Cruz;Comum;9;Departamento de Engenharia Rural;CCAE
+277;4;Gael Pereira;Administrador;9;Departamento de Engenharia Rural;CCAE
+278;232;Gustavo Duarte;Comum;9;Departamento de Engenharia Rural;CCAE
+279;403;Gustavo Viana;Comum;9;Departamento de Engenharia Rural;CCAE
+280;249;Heitor Montenegro;Comum;9;Departamento de Engenharia Rural;CCAE
+281;119;Helena da Conceição;Comum;9;Departamento de Engenharia Rural;CCAE
+282;367;Isabel Aparecida;Comum;9;Departamento de Engenharia Rural;CCAE
+283;6;Isabela Jesus;Administrador;9;Departamento de Engenharia Rural;CCAE
+284;12;Isabela Pereira;Comum;9;Departamento de Engenharia Rural;CCAE
+285;125;Jade Martins;Comum;9;Departamento de Engenharia Rural;CCAE
+286;637;José Martins;Comum;9;Departamento de Engenharia Rural;CCAE
+287;5;Juan Casa Grande;Administrador;9;Departamento de Engenharia Rural;CCAE
+288;36;Leandro Vargas;Comum;9;Departamento de Engenharia Rural;CCAE
+289;624;Lorenzo Lopes;Comum;9;Departamento de Engenharia Rural;CCAE
+290;156;Luan da Mota;Comum;9;Departamento de Engenharia Rural;CCAE
+291;99;Luísa Moreira;Comum;9;Departamento de Engenharia Rural;CCAE
+292;1;Manuela Almeida;Comum;9;Departamento de Engenharia Rural;CCAE
+293;16;Maria Abreu;Comum;9;Departamento de Engenharia Rural;CCAE
+294;340;Mariah Monteiro;Comum;9;Departamento de Engenharia Rural;CCAE
+295;78;Matheus Camargo;Comum;9;Departamento de Engenharia Rural;CCAE
+296;724;Natália da Costa;Comum;9;Departamento de Engenharia Rural;CCAE
+297;615;Nina Moreira;Comum;9;Departamento de Engenharia Rural;CCAE
+298;84;Olivia Ferreira;Comum;9;Departamento de Engenharia Rural;CCAE
+299;117;Olívia Martins;Comum;9;Departamento de Engenharia Rural;CCAE
+300;131;Pietro Moraes;Comum;9;Departamento de Engenharia Rural;CCAE
+301;192;Rafael das Neves;Comum;9;Departamento de Engenharia Rural;CCAE
+302;207;Rafaela Silveira;Comum;9;Departamento de Engenharia Rural;CCAE
+303;661;Raul Garcia;Comum;9;Departamento de Engenharia Rural;CCAE
+304;263;Ravi Lucca Teixeira;Comum;9;Departamento de Engenharia Rural;CCAE
+305;303;Ravy Aragão;Comum;9;Departamento de Engenharia Rural;CCAE
+306;30;Ryan Campos;Comum;9;Departamento de Engenharia Rural;CCAE
+307;203;Sara Oliveira;Comum;9;Departamento de Engenharia Rural;CCAE
+308;9;Sara Silva;Comum;9;Departamento de Engenharia Rural;CCAE
+309;673;Sarah Silveira;Comum;9;Departamento de Engenharia Rural;CCAE
+310;410;Sophia Viana;Comum;9;Departamento de Engenharia Rural;CCAE
+311;3;Stephany Siqueira;Comum;9;Departamento de Engenharia Rural;CCAE
+312;375;Thales Cirino;Comum;9;Departamento de Engenharia Rural;CCAE
+313;126;Ana Julia Vargas;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+314;2;Apollo Moura;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+315;270;Apollo Rocha;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+316;96;Asafe Borges;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+317;617;Bruna Teixeira;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+318;26;Davi Lucas Lopes;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+319;239;Eloah da Costa;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+320;589;Enrico Cassiano;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+321;166;Felipe Aragão;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+322;346;Gael Henrique Fogaça;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+323;4;Gael Pereira;Administrador;15;Departamento de Engenharia de Alimentos;CCAE
+324;115;Heitor Moura;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+325;194;João Pedro Pacheco;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+326;159;Lavínia da Mata;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+327;692;Levi Barros;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+328;424;Luan Caldeira;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+329;172;Luiz Otávio Ferreira;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+330;265;Luiz Otávio Silveira;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+331;95;Luiza Jesus;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+332;27;Mariah Camargo;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+333;720;Olívia Mendes;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+334;661;Raul Garcia;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+335;31;Rhavi Fernandes;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+336;257;Rodrigo das Neves;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+337;30;Ryan Campos;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+338;747;Sabrina Jesus;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+339;566;Sara Macedo;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+340;3;Stephany Siqueira;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+341;336;Valentina Campos;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+342;113;Vitor Gabriel da Cruz;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+343;667;Yan Machado;Comum;15;Departamento de Engenharia de Alimentos;CCAE
+344;50;Ana Sophia Campos;Comum;13;Departamento de Medicina Veterinária;CCAE
+345;345;Anna Liz Moura;Comum;13;Departamento de Medicina Veterinária;CCAE
+346;181;Ayla Rodrigues;Comum;13;Departamento de Medicina Veterinária;CCAE
+347;144;Bento Nogueira;Comum;13;Departamento de Medicina Veterinária;CCAE
+348;91;Bento Souza;Comum;13;Departamento de Medicina Veterinária;CCAE
+349;65;Brenda Vasconcelos;Comum;13;Departamento de Medicina Veterinária;CCAE
+350;706;Carlos Eduardo da Rosa;Comum;13;Departamento de Medicina Veterinária;CCAE
+351;63;Carolina Novais;Comum;13;Departamento de Medicina Veterinária;CCAE
+352;164;Clarice da Cunha;Comum;13;Departamento de Medicina Veterinária;CCAE
+353;718;Enrico Ramos;Comum;13;Departamento de Medicina Veterinária;CCAE
+354;4;Gael Pereira;Administrador;13;Departamento de Medicina Veterinária;CCAE
+355;122;Giovanna Ramos;Comum;13;Departamento de Medicina Veterinária;CCAE
+356;580;Guilherme Oliveira;Comum;13;Departamento de Medicina Veterinária;CCAE
+357;268;Helena Guerra;Comum;13;Departamento de Medicina Veterinária;CCAE
+358;125;Jade Martins;Comum;13;Departamento de Medicina Veterinária;CCAE
+359;87;José Mendonça;Comum;13;Departamento de Medicina Veterinária;CCAE
+360;248;Liam Gonçalves;Comum;13;Departamento de Medicina Veterinária;CCAE
+361;32;Luan Sousa;Comum;13;Departamento de Medicina Veterinária;CCAE
+362;309;Manuella Barros;Comum;13;Departamento de Medicina Veterinária;CCAE
+363;244;Mariane Barros;Comum;13;Departamento de Medicina Veterinária;CCAE
+364;19;Matheus Correia;Comum;13;Departamento de Medicina Veterinária;CCAE
+365;111;Nicole Câmara;Comum;13;Departamento de Medicina Veterinária;CCAE
+366;733;Pedro Mendes;Comum;13;Departamento de Medicina Veterinária;CCAE
+367;379;Renan Barbosa;Comum;13;Departamento de Medicina Veterinária;CCAE
+368;178;Sophie Cunha;Comum;13;Departamento de Medicina Veterinária;CCAE
+369;53;Zoe Freitas;Comum;13;Departamento de Medicina Veterinária;CCAE
+370;191;Ágatha Barbosa;Comum;13;Departamento de Medicina Veterinária;CCAE
+371;136;Ágatha Montenegro;Comum;13;Departamento de Medicina Veterinária;CCAE
+372;11;Alexia Santos;Comum;12;Departamento de Zootecnia;CCAE
+373;567;Ana Lívia da Conceição;Comum;12;Departamento de Zootecnia;CCAE
+374;37;Antony Siqueira;Comum;12;Departamento de Zootecnia;CCAE
+375;75;Apollo Sá;Comum;12;Departamento de Zootecnia;CCAE
+376;338;Catarina Caldeira;Comum;12;Departamento de Zootecnia;CCAE
+377;564;Danilo Pacheco;Comum;12;Departamento de Zootecnia;CCAE
+378;313;Davi Lucca das Neves;Comum;12;Departamento de Zootecnia;CCAE
+379;28;Emanuelly Santos;Comum;12;Departamento de Zootecnia;CCAE
+380;133;Erick Azevedo;Comum;12;Departamento de Zootecnia;CCAE
+381;124;Erick Oliveira;Comum;12;Departamento de Zootecnia;CCAE
+382;599;Felipe Fernandes;Comum;12;Departamento de Zootecnia;CCAE
+383;411;Fernanda Cavalcanti;Comum;12;Departamento de Zootecnia;CCAE
+384;55;Fernando Castro;Comum;12;Departamento de Zootecnia;CCAE
+385;4;Gael Pereira;Administrador;12;Departamento de Zootecnia;CCAE
+386;580;Guilherme Oliveira;Comum;12;Departamento de Zootecnia;CCAE
+387;268;Helena Guerra;Comum;12;Departamento de Zootecnia;CCAE
+388;45;Henrique Oliveira;Comum;12;Departamento de Zootecnia;CCAE
+389;15;Liam Novais;Comum;12;Departamento de Zootecnia;CCAE
+390;426;Liz Camargo;Comum;12;Departamento de Zootecnia;CCAE
+391;571;Lucas Gabriel Azevedo;Comum;12;Departamento de Zootecnia;CCAE
+392;1;Manuela Almeida;Comum;12;Departamento de Zootecnia;CCAE
+393;279;Marcelo Pacheco;Comum;12;Departamento de Zootecnia;CCAE
+394;165;Pedro Lucas Lima;Comum;12;Departamento de Zootecnia;CCAE
+395;207;Rafaela Silveira;Comum;12;Departamento de Zootecnia;CCAE
+396;282;Raquel da Cruz;Comum;12;Departamento de Zootecnia;CCAE
+397;661;Raul Garcia;Comum;12;Departamento de Zootecnia;CCAE
+398;104;Théo Novaes;Comum;12;Departamento de Zootecnia;CCAE
+399;353;Vinicius Mendonça;Comum;12;Departamento de Zootecnia;CCAE
+400;652;Vitor Sales;Comum;12;Departamento de Zootecnia;CCAE
+401;567;Ana Lívia da Conceição;Comum;35;Hovet - Hospital Veterinário;CCAE
+402;181;Ayla Rodrigues;Comum;35;Hovet - Hospital Veterinário;CCAE
+403;674;Brayan Rezende;Comum;35;Hovet - Hospital Veterinário;CCAE
+404;65;Brenda Vasconcelos;Comum;35;Hovet - Hospital Veterinário;CCAE
+405;676;Breno Costela;Comum;35;Hovet - Hospital Veterinário;CCAE
+406;580;Guilherme Oliveira;Comum;35;Hovet - Hospital Veterinário;CCAE
+407;405;Guilherme Viana;Comum;35;Hovet - Hospital Veterinário;CCAE
+408;351;Ian Moura;Comum;35;Hovet - Hospital Veterinário;CCAE
+409;60;Lavínia Novaes;Comum;35;Hovet - Hospital Veterinário;CCAE
+410;309;Manuella Barros;Comum;35;Hovet - Hospital Veterinário;CCAE
+411;19;Matheus Correia;Comum;35;Hovet - Hospital Veterinário;CCAE
+412;693;Maya Nunes;Comum;35;Hovet - Hospital Veterinário;CCAE
+413;423;Pedro Miguel Moraes;Comum;35;Hovet - Hospital Veterinário;CCAE
+414;379;Renan Barbosa;Comum;35;Hovet - Hospital Veterinário;CCAE
+415;136;Ágatha Montenegro;Comum;35;Hovet - Hospital Veterinário;CCAE
+416;267;Bento Sá;Comum;36;Programa de Pós Graduação, Genética e Melhoramento;CCAE
+417;658;Daniel da Conceição;Comum;36;Programa de Pós Graduação, Genética e Melhoramento;CCAE
+418;106;Emanuelly Cardoso;Comum;36;Programa de Pós Graduação, Genética e Melhoramento;CCAE
+419;101;Kevin Ribeiro;Comum;36;Programa de Pós Graduação, Genética e Melhoramento;CCAE
+420;745;Leonardo Azevedo;Comum;36;Programa de Pós Graduação, Genética e Melhoramento;CCAE
+421;120;Murilo da Cruz;Comum;36;Programa de Pós Graduação, Genética e Melhoramento;CCAE
+422;615;Nina Moreira;Comum;36;Programa de Pós Graduação, Genética e Melhoramento;CCAE
+423;397;Pedro Miguel Azevedo;Comum;36;Programa de Pós Graduação, Genética e Melhoramento;CCAE
+424;39;Asafe Aragão;Comum;10;Secretaria Geral do CCAE;CCAE
+425;181;Ayla Rodrigues;Comum;10;Secretaria Geral do CCAE;CCAE
+426;568;Diego da Mata;Comum;10;Secretaria Geral do CCAE;CCAE
+427;107;Emanuella Cavalcanti;Comum;10;Secretaria Geral do CCAE;CCAE
+428;4;Gael Pereira;Administrador;10;Secretaria Geral do CCAE;CCAE
+429;45;Henrique Oliveira;Comum;10;Secretaria Geral do CCAE;CCAE
+430;630;Isis Viana;Comum;10;Secretaria Geral do CCAE;CCAE
+431;570;Juan Pimenta;Comum;10;Secretaria Geral do CCAE;CCAE
+432;81;Maria Helena Guerra;Comum;10;Secretaria Geral do CCAE;CCAE
+433;157;Mirella Marques;Comum;10;Secretaria Geral do CCAE;CCAE
+434;98;Pietro Costa;Comum;10;Secretaria Geral do CCAE;CCAE
+435;130;Theodoro da Rocha;Comum;10;Secretaria Geral do CCAE;CCAE
+436;7;Yasmin Porto;Operador;10;Secretaria Geral do CCAE;CCAE
+437;583;Davi Miguel Borges;Comum;26;Secretaria de Pós Graduação em Ciência e Tecnologia de Alimentos;CCAE
+438;568;Diego da Mata;Comum;26;Secretaria de Pós Graduação em Ciência e Tecnologia de Alimentos;CCAE
+439;553;Helena da Luz;Comum;26;Secretaria de Pós Graduação em Ciência e Tecnologia de Alimentos;CCAE
+440;49;Larissa da Conceição;Comum;26;Secretaria de Pós Graduação em Ciência e Tecnologia de Alimentos;CCAE
+441;575;Luan Rios;Comum;26;Secretaria de Pós Graduação em Ciência e Tecnologia de Alimentos;CCAE
+442;16;Maria Abreu;Comum;26;Secretaria de Pós Graduação em Ciência e Tecnologia de Alimentos;CCAE
+443;98;Pietro Costa;Comum;26;Secretaria de Pós Graduação em Ciência e Tecnologia de Alimentos;CCAE
+444;593;Raquel Novaes;Comum;26;Secretaria de Pós Graduação em Ciência e Tecnologia de Alimentos;CCAE
+445;673;Sarah Silveira;Comum;26;Secretaria de Pós Graduação em Ciência e Tecnologia de Alimentos;CCAE
+446;3;Stephany Siqueira;Comum;26;Secretaria de Pós Graduação em Ciência e Tecnologia de Alimentos;CCAE
+447;667;Yan Machado;Comum;26;Secretaria de Pós Graduação em Ciência e Tecnologia de Alimentos;CCAE
+448;339;Levi Caldeira;Comum;40;Secretaria de Pós Graduação em Ciências Florestais;CCAE
+449;39;Asafe Aragão;Comum;27;Secretaria de Pós Graduação em Produção Vegetal;CCAE
+450;144;Bento Nogueira;Comum;27;Secretaria de Pós Graduação em Produção Vegetal;CCAE
+451;45;Henrique Oliveira;Comum;27;Secretaria de Pós Graduação em Produção Vegetal;CCAE
+452;392;Luiz Otávio Vargas;Comum;27;Secretaria de Pós Graduação em Produção Vegetal;CCAE
+453;654;Lívia da Mata;Comum;27;Secretaria de Pós Graduação em Produção Vegetal;CCAE
+454;397;Pedro Miguel Azevedo;Comum;27;Secretaria de Pós Graduação em Produção Vegetal;CCAE
+455;98;Pietro Costa;Comum;27;Secretaria de Pós Graduação em Produção Vegetal;CCAE
+456;672;Stephany Marques;Comum;27;Secretaria de Pós Graduação em Produção Vegetal;CCAE
+457;146;Diego da Mota;Comum;33;Comitê de Ética em Pesquisa com Seres Humanos;CCENS
+458;629;Luiz Gustavo da Luz;Comum;33;Comitê de Ética em Pesquisa com Seres Humanos;CCENS
+459;1;Manuela Almeida;Comum;33;Comitê de Ética em Pesquisa com Seres Humanos;CCENS
+460;143;Olívia Guerra;Comum;33;Comitê de Ética em Pesquisa com Seres Humanos;CCENS
+461;128;Ágatha Fernandes;Comum;33;Comitê de Ética em Pesquisa com Seres Humanos;CCENS
+462;77;Agatha Silva;Comum;7;Departamento de Biologia;CCENS
+463;155;Ana Sophia Sales;Comum;7;Departamento de Biologia;CCENS
+464;610;André Vargas;Comum;7;Departamento de Biologia;CCENS
+465;17;Apollo Montenegro;Comum;7;Departamento de Biologia;CCENS
+466;2;Apollo Moura;Comum;7;Departamento de Biologia;CCENS
+467;110;Apollo Ribeiro;Comum;7;Departamento de Biologia;CCENS
+468;75;Apollo Sá;Comum;7;Departamento de Biologia;CCENS
+469;185;Ayla Oliveira;Comum;7;Departamento de Biologia;CCENS
+470;250;Bella Vieira;Comum;7;Departamento de Biologia;CCENS
+471;289;Benjamin Pimenta;Comum;7;Departamento de Biologia;CCENS
+472;94;Bernardo Silva;Comum;7;Departamento de Biologia;CCENS
+473;639;Bianca Ramos;Comum;7;Departamento de Biologia;CCENS
+474;737;Brayan Cunha;Comum;7;Departamento de Biologia;CCENS
+475;284;Breno Mendonça;Comum;7;Departamento de Biologia;CCENS
+476;617;Bruna Teixeira;Comum;7;Departamento de Biologia;CCENS
+477;325;Davi Pimenta;Comum;7;Departamento de Biologia;CCENS
+478;568;Diego da Mata;Comum;7;Departamento de Biologia;CCENS
+479;146;Diego da Mota;Comum;7;Departamento de Biologia;CCENS
+480;743;Dom Novaes;Comum;7;Departamento de Biologia;CCENS
+481;235;Eduardo Pereira;Comum;7;Departamento de Biologia;CCENS
+482;251;Emanuel Vargas;Comum;7;Departamento de Biologia;CCENS
+483;106;Emanuelly Cardoso;Comum;7;Departamento de Biologia;CCENS
+484;211;Emanuelly Cavalcanti;Comum;7;Departamento de Biologia;CCENS
+485;682;Emanuelly da Costa;Comum;7;Departamento de Biologia;CCENS
+486;64;Francisco Costa;Comum;7;Departamento de Biologia;CCENS
+487;651;Heitor Monteiro;Comum;7;Departamento de Biologia;CCENS
+488;12;Isabela Pereira;Comum;7;Departamento de Biologia;CCENS
+489;357;Isabelly Sales;Comum;7;Departamento de Biologia;CCENS
+490;618;Isaque Araújo;Comum;7;Departamento de Biologia;CCENS
+491;210;Isaque Novais;Comum;7;Departamento de Biologia;CCENS
+492;582;Josué Cunha;Comum;7;Departamento de Biologia;CCENS
+493;660;Julia Freitas;Comum;7;Departamento de Biologia;CCENS
+494;653;Juliana Dias;Comum;7;Departamento de Biologia;CCENS
+495;334;Kaique da Cruz;Comum;7;Departamento de Biologia;CCENS
+496;575;Luan Rios;Comum;7;Departamento de Biologia;CCENS
+497;238;Luiz Felipe Fogaça;Comum;7;Departamento de Biologia;CCENS
+498;609;Luiz Miguel Jesus;Comum;7;Departamento de Biologia;CCENS
+499;412;Marcos Vinicius Campos;Comum;7;Departamento de Biologia;CCENS
+500;372;Maria Alice Cardoso;Comum;7;Departamento de Biologia;CCENS
+501;579;Maria da Rosa;Comum;7;Departamento de Biologia;CCENS
+502;621;Mateus Nascimento;Comum;7;Departamento de Biologia;CCENS
+503;19;Matheus Correia;Comum;7;Departamento de Biologia;CCENS
+504;173;Nathan Jesus;Comum;7;Departamento de Biologia;CCENS
+505;721;Nathan Nogueira;Comum;7;Departamento de Biologia;CCENS
+506;177;Natália Silva;Comum;7;Departamento de Biologia;CCENS
+507;217;Olivia Moreira;Comum;7;Departamento de Biologia;CCENS
+508;397;Pedro Miguel Azevedo;Comum;7;Departamento de Biologia;CCENS
+509;577;Pietro Oliveira;Comum;7;Departamento de Biologia;CCENS
+510;282;Raquel da Cruz;Comum;7;Departamento de Biologia;CCENS
+511;3;Stephany Siqueira;Comum;7;Departamento de Biologia;CCENS
+512;237;Valentina da Costa;Comum;7;Departamento de Biologia;CCENS
+513;626;Zoe Aparecida;Comum;7;Departamento de Biologia;CCENS
+514;11;Alexia Santos;Comum;5;Departamento de Computação;CCENS
+515;371;Ana Lívia Abreu;Comum;5;Departamento de Computação;CCENS
+516;17;Apollo Montenegro;Comum;5;Departamento de Computação;CCENS
+517;75;Apollo Sá;Comum;5;Departamento de Computação;CCENS
+518;43;Asafe da Luz;Comum;5;Departamento de Computação;CCENS
+519;617;Bruna Teixeira;Comum;5;Departamento de Computação;CCENS
+520;146;Diego da Mota;Comum;5;Departamento de Computação;CCENS
+521;220;Emanuel Lima;Comum;5;Departamento de Computação;CCENS
+522;106;Emanuelly Cardoso;Comum;5;Departamento de Computação;CCENS
+523;214;Evelyn Lima;Comum;5;Departamento de Computação;CCENS
+524;288;Francisco Teixeira;Comum;5;Departamento de Computação;CCENS
+525;739;Henrique Correia;Comum;5;Departamento de Computação;CCENS
+526;368;Isabella da Rocha;Comum;5;Departamento de Computação;CCENS
+527;618;Isaque Araújo;Comum;5;Departamento de Computação;CCENS
+528;163;Isaque Novaes;Comum;5;Departamento de Computação;CCENS
+529;415;José Cavalcante;Comum;5;Departamento de Computação;CCENS
+530;701;João Vitor Cavalcanti;Comum;5;Departamento de Computação;CCENS
+531;691;Kevin Costela;Comum;5;Departamento de Computação;CCENS
+532;255;Kevin Sampaio;Comum;5;Departamento de Computação;CCENS
+533;159;Lavínia da Mata;Comum;5;Departamento de Computação;CCENS
+534;575;Luan Rios;Comum;5;Departamento de Computação;CCENS
+535;698;Maitê Porto;Comum;5;Departamento de Computação;CCENS
+536;1;Manuela Almeida;Comum;5;Departamento de Computação;CCENS
+537;707;Maria Vitória Nogueira;Comum;5;Departamento de Computação;CCENS
+538;695;Maya Mendes;Comum;5;Departamento de Computação;CCENS
+539;143;Olívia Guerra;Comum;5;Departamento de Computação;CCENS
+540;374;Otto Pacheco;Comum;5;Departamento de Computação;CCENS
+541;381;Pedro Lucas Moreira;Comum;5;Departamento de Computação;CCENS
+542;190;Raquel Mendonça;Comum;5;Departamento de Computação;CCENS
+543;401;Ravi Campos;Comum;5;Departamento de Computação;CCENS
+544;274;Ravi Lucca Martins;Comum;5;Departamento de Computação;CCENS
+545;650;Ravi Lucca Sales;Comum;5;Departamento de Computação;CCENS
+546;587;Theo Pacheco;Comum;5;Departamento de Computação;CCENS
+547;336;Valentina Campos;Comum;5;Departamento de Computação;CCENS
+548;354;Vinicius Cassiano;Comum;5;Departamento de Computação;CCENS
+549;640;Alana Aparecida;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+550;719;Alice Novais;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+551;664;Alice Oliveira;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+552;365;Ana Cecília Cavalcante;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+553;142;Ana Luiza Pires;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+554;17;Apollo Montenegro;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+555;712;Ayla Souza;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+556;89;Carlos Eduardo Porto;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+557;129;Clarice Peixoto;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+558;738;Davi Luiz Viana;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+559;146;Diego da Mota;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+560;393;Eduarda Fonseca;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+561;598;Eduardo Correia;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+562;235;Eduardo Pereira;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+563;414;Emanuella da Rocha;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+564;106;Emanuelly Cardoso;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+565;589;Enrico Cassiano;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+566;4;Gael Pereira;Administrador;11;Departamento de Farmácia e Nutrição;CCENS
+567;553;Helena da Luz;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+568;657;Isabel Barbosa;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+569;12;Isabela Pereira;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+570;209;Isabelly Fonseca;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+571;618;Isaque Araújo;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+572;684;Jade Vieira;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+573;415;José Cavalcante;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+574;100;José Pedro Castro;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+575;584;Juliana Vargas;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+576;123;Júlia Fogaça;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+577;147;Júlia Mendes;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+578;101;Kevin Ribeiro;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+579;407;Larissa Camargo;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+580;159;Lavínia da Mata;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+581;565;Laís Fonseca;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+582;184;Leonardo da Mota;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+583;70;Liam Cavalcanti;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+584;726;Liz Cirino;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+585;424;Luan Caldeira;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+586;575;Luan Rios;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+587;238;Luiz Felipe Fogaça;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+588;219;Luiz Gustavo Melo;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+589;18;Manuella Camargo;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+590;13;Marcela Cardoso;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+591;16;Maria Abreu;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+592;394;Maria Eduarda da Mota;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+593;83;Maria Lopes;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+594;370;Mariane Rios;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+595;631;Marina da Costa;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+596;47;Milena Pinto;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+597;120;Murilo da Cruz;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+598;648;Nathan Guerra;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+599;22;Nicole da Conceição;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+600;103;Paulo Nascimento;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+601;134;Pietra Ramos;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+602;247;Pietro Casa Grande;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+603;93;Pietro da Conceição;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+604;132;Samuel Machado;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+605;566;Sara Macedo;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+606;213;Sophie Melo;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+607;150;Stephany Cardoso;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+608;3;Stephany Siqueira;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+609;118;Thales Fernandes;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+610;202;Theo Monteiro;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+611;14;Théo Vargas;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+612;679;Zoe Araújo;Comum;11;Departamento de Farmácia e Nutrição;CCENS
+613;419;Alana Gonçalves;Comum;18;Departamento de Geologia;CCENS
+614;33;Allana Ribeiro;Comum;18;Departamento de Geologia;CCENS
+615;700;Aylla Almeida;Comum;18;Departamento de Geologia;CCENS
+616;617;Bruna Teixeira;Comum;18;Departamento de Geologia;CCENS
+617;388;Bruno da Luz;Comum;18;Departamento de Geologia;CCENS
+618;68;Caio Sampaio;Comum;18;Departamento de Geologia;CCENS
+619;716;Clara Costela;Comum;18;Departamento de Geologia;CCENS
+620;581;Daniela Cardoso;Comum;18;Departamento de Geologia;CCENS
+621;151;Dante Pires;Comum;18;Departamento de Geologia;CCENS
+622;106;Emanuelly Cardoso;Comum;18;Departamento de Geologia;CCENS
+623;127;Esther Moreira;Comum;18;Departamento de Geologia;CCENS
+624;4;Gael Pereira;Administrador;18;Departamento de Geologia;CCENS
+625;71;Helena da Mota;Comum;18;Departamento de Geologia;CCENS
+626;74;Isabel Nascimento;Comum;18;Departamento de Geologia;CCENS
+627;12;Isabela Pereira;Comum;18;Departamento de Geologia;CCENS
+628;618;Isaque Araújo;Comum;18;Departamento de Geologia;CCENS
+629;415;José Cavalcante;Comum;18;Departamento de Geologia;CCENS
+630;271;Juliana Costela;Comum;18;Departamento de Geologia;CCENS
+631;359;Kevin Melo;Comum;18;Departamento de Geologia;CCENS
+632;382;Lívia Santos;Comum;18;Departamento de Geologia;CCENS
+633;16;Maria Abreu;Comum;18;Departamento de Geologia;CCENS
+634;62;Marina Silva;Comum;18;Departamento de Geologia;CCENS
+635;300;Nicolas Pimenta;Comum;18;Departamento de Geologia;CCENS
+636;744;Raul Lima;Comum;18;Departamento de Geologia;CCENS
+637;137;Stephany Guerra;Comum;18;Departamento de Geologia;CCENS
+638;162;Valentina Ferreira;Comum;18;Departamento de Geologia;CCENS
+639;11;Alexia Santos;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+640;380;Amanda Lopes;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+641;425;Ana Clara Cavalcanti;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+642;204;Antonella Siqueira;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+643;17;Apollo Montenegro;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+644;75;Apollo Sá;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+645;116;Aurora Camargo;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+646;189;Aurora Silva;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+647;254;Bento Moreira;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+648;44;Brenda Machado;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+649;617;Bruna Teixeira;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+650;568;Diego da Mata;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+651;146;Diego da Mota;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+652;350;Emanuella Cavalcante;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+653;106;Emanuelly Cardoso;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+654;409;Ian Jesus;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+655;12;Isabela Pereira;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+656;384;Isabelly Ferreira;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+657;618;Isaque Araújo;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+658;415;José Cavalcante;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+659;335;João Pedro Rezende;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+660;82;Kevin Gomes;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+661;67;Levi Moreira;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+662;711;Liz Cavalcante;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+663;596;Luan Novaes;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+664;578;Luigi Campos;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+665;398;Maitê Peixoto;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+666;1;Manuela Almeida;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+667;16;Maria Abreu;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+668;709;Maria Liz Cavalcanti;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+669;19;Matheus Correia;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+670;3;Stephany Siqueira;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+671;713;Thales Machado;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+672;162;Valentina Ferreira;Comum;8;Departamento de Matemática Pura e Aplicada;CCENS
+673;240;Ana Liz Monteiro;Comum;14;Departamento de Química e Física;CCENS
+674;383;Ana Luiza das Neves;Comum;14;Departamento de Química e Física;CCENS
+675;573;Anthony Gabriel Montenegro;Comum;14;Departamento de Química e Física;CCENS
+676;347;Anthony Gabriel da Conceição;Comum;14;Departamento de Química e Física;CCENS
+677;17;Apollo Montenegro;Comum;14;Departamento de Química e Física;CCENS
+678;75;Apollo Sá;Comum;14;Departamento de Química e Física;CCENS
+679;287;Arthur Costela;Comum;14;Departamento de Química e Física;CCENS
+680;594;Augusto Pereira;Comum;14;Departamento de Química e Física;CCENS
+681;611;Bella Aparecida;Comum;14;Departamento de Química e Física;CCENS
+682;595;Bento Aragão;Comum;14;Departamento de Química e Física;CCENS
+683;617;Bruna Teixeira;Comum;14;Departamento de Química e Física;CCENS
+684;121;Bárbara Peixoto;Comum;14;Departamento de Química e Física;CCENS
+685;73;Caleb Pimenta;Comum;14;Departamento de Química e Física;CCENS
+686;406;Camila Sousa;Comum;14;Departamento de Química e Física;CCENS
+687;63;Carolina Novais;Comum;14;Departamento de Química e Física;CCENS
+688;728;Daniel Pacheco;Comum;14;Departamento de Química e Física;CCENS
+689;146;Diego da Mota;Comum;14;Departamento de Química e Física;CCENS
+690;195;Emanuella Azevedo;Comum;14;Departamento de Química e Física;CCENS
+691;106;Emanuelly Cardoso;Comum;14;Departamento de Química e Física;CCENS
+692;256;Fernanda Carvalho;Comum;14;Departamento de Química e Física;CCENS
+693;168;Gabrielly Vieira;Administrador;14;Departamento de Química e Física;CCENS
+694;659;Henry da Cunha;Comum;14;Departamento de Química e Física;CCENS
+695;344;Igor Barbosa;Comum;14;Departamento de Química e Física;CCENS
+696;736;Igor Lopes;Comum;14;Departamento de Química e Física;CCENS
+697;618;Isaque Araújo;Comum;14;Departamento de Química e Física;CCENS
+698;415;José Cavalcante;Comum;14;Departamento de Química e Física;CCENS
+699;34;João Gabriel Cavalcante;Comum;14;Departamento de Química e Física;CCENS
+700;742;Kaique da Luz;Comum;14;Departamento de Química e Física;CCENS
+701;286;Kamilly Rodrigues;Comum;14;Departamento de Química e Física;CCENS
+702;58;Lara Montenegro;Comum;14;Departamento de Química e Física;CCENS
+703;159;Lavínia da Mata;Comum;14;Departamento de Química e Física;CCENS
+704;643;Laís Sousa;Comum;14;Departamento de Química e Física;CCENS
+705;592;Liz Montenegro;Comum;14;Departamento de Química e Física;CCENS
+706;369;Luara Oliveira;Comum;14;Departamento de Química e Física;CCENS
+707;571;Lucas Gabriel Azevedo;Comum;14;Departamento de Química e Física;CCENS
+708;366;Luigi da Rosa;Comum;14;Departamento de Química e Física;CCENS
+709;183;Manuella Teixeira;Comum;14;Departamento de Química e Física;CCENS
+710;16;Maria Abreu;Comum;14;Departamento de Química e Física;CCENS
+711;139;Maria Flor Rezende;Comum;14;Departamento de Química e Física;CCENS
+712;10;Maria Julia Araújo;Comum;14;Departamento de Química e Física;CCENS
+713;290;Mariane Cardoso;Comum;14;Departamento de Química e Física;CCENS
+714;141;Mariane Ferreira;Comum;14;Departamento de Química e Física;CCENS
+715;616;Marina Castro;Comum;14;Departamento de Química e Física;CCENS
+716;78;Matheus Camargo;Comum;14;Departamento de Química e Física;CCENS
+717;59;Melissa Nunes;Comum;14;Departamento de Química e Física;CCENS
+718;404;Nina Câmara;Comum;14;Departamento de Química e Física;CCENS
+719;636;Olívia Pires;Comum;14;Departamento de Química e Física;CCENS
+720;145;Ravi Lucca Fonseca;Comum;14;Departamento de Química e Física;CCENS
+721;303;Ravy Aragão;Comum;14;Departamento de Química e Física;CCENS
+722;323;Renan Moreira;Comum;14;Departamento de Química e Física;CCENS
+723;696;Sabrina Rios;Comum;14;Departamento de Química e Física;CCENS
+724;566;Sara Macedo;Comum;14;Departamento de Química e Física;CCENS
+725;9;Sara Silva;Comum;14;Departamento de Química e Física;CCENS
+726;356;Stella Lima;Comum;14;Departamento de Química e Física;CCENS
+727;112;Vinícius da Conceição;Comum;14;Departamento de Química e Física;CCENS
+728;273;Yuri Vieira;Comum;14;Departamento de Química e Física;CCENS
+729;673;Sarah Silveira;Comum;41;Programa de Pós-Graduação em Engenharia Química;CCENS
+730;17;Apollo Montenegro;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+731;75;Apollo Sá;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+732;617;Bruna Teixeira;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+733;568;Diego da Mata;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+734;146;Diego da Mota;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+735;614;Diogo Abreu;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+736;106;Emanuelly Cardoso;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+737;12;Isabela Pereira;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+738;618;Isaque Araújo;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+739;415;José Cavalcante;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+740;575;Luan Rios;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+741;571;Lucas Gabriel Azevedo;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+742;16;Maria Abreu;Comum;34;SUD - Secretaria Única de Departamentos CCENS;CCENS
+743;575;Luan Rios;Comum;39;Sec Pós Graduação em Ensino, Educação Básica e Formação de Professores;CCENS
+744;593;Raquel Novaes;Comum;39;Sec Pós Graduação em Ensino, Educação Básica e Formação de Professores;CCENS
+745;9;Sara Silva;Comum;39;Sec Pós Graduação em Ensino, Educação Básica e Formação de Professores;CCENS
+746;673;Sarah Silveira;Comum;39;Sec Pós Graduação em Ensino, Educação Básica e Formação de Professores;CCENS
+747;617;Bruna Teixeira;Comum;6;Secretaria Geral do CCENS;CCENS
+748;80;Dom Vasconcelos;Comum;6;Secretaria Geral do CCENS;CCENS
+749;107;Emanuella Cavalcanti;Comum;6;Secretaria Geral do CCENS;CCENS
+750;123;Júlia Fogaça;Comum;6;Secretaria Geral do CCENS;CCENS
+751;732;Lorena Ribeiro;Comum;6;Secretaria Geral do CCENS;CCENS
+752;575;Luan Rios;Comum;6;Secretaria Geral do CCENS;CCENS
+753;61;Luara Monteiro;Comum;6;Secretaria Geral do CCENS;CCENS
+754;81;Maria Helena Guerra;Comum;6;Secretaria Geral do CCENS;CCENS
+755;370;Mariane Rios;Comum;6;Secretaria Geral do CCENS;CCENS
+756;98;Pietro Costa;Comum;6;Secretaria Geral do CCENS;CCENS
+757;93;Pietro da Conceição;Comum;6;Secretaria Geral do CCENS;CCENS
+758;593;Raquel Novaes;Comum;6;Secretaria Geral do CCENS;CCENS
+759;566;Sara Macedo;Comum;6;Secretaria Geral do CCENS;CCENS
+760;130;Theodoro da Rocha;Comum;6;Secretaria Geral do CCENS;CCENS
+761;128;Ágatha Fernandes;Comum;6;Secretaria Geral do CCENS;CCENS
+762;144;Bento Nogueira;Comum;37;Secretaria de Pós Graduação em Agroquímica;CCENS
+763;583;Davi Miguel Borges;Comum;37;Secretaria de Pós Graduação em Agroquímica;CCENS
+764;49;Larissa da Conceição;Comum;37;Secretaria de Pós Graduação em Agroquímica;CCENS
+765;575;Luan Rios;Comum;37;Secretaria de Pós Graduação em Agroquímica;CCENS
+766;654;Lívia da Mata;Comum;37;Secretaria de Pós Graduação em Agroquímica;CCENS
+767;667;Yan Machado;Comum;37;Secretaria de Pós Graduação em Agroquímica;CCENS
+768;583;Davi Miguel Borges;Comum;38;Secretaria de Pós Graduação em Assistência Farmacêutica;CCENS
+769;101;Kevin Ribeiro;Comum;38;Secretaria de Pós Graduação em Assistência Farmacêutica;CCENS
+770;593;Raquel Novaes;Comum;38;Secretaria de Pós Graduação em Assistência Farmacêutica;CCENS
+771;673;Sarah Silveira;Comum;38;Secretaria de Pós Graduação em Assistência Farmacêutica;CCENS
+772;688;Theodoro da Cruz;Comum;38;Secretaria de Pós Graduação em Assistência Farmacêutica;CCENS
+773;667;Yan Machado;Comum;38;Secretaria de Pós Graduação em Assistência Farmacêutica;CCENS

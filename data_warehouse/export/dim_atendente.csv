@@ -1,0 +1,32 @@
+﻿sk_atendente;id_usuario;tecnico;perfil_sistema;nivel
+-1;;Não atribuído;N/A;Não atribuído
+1;681;Alexia Marques;Comum;N1
+2;11;Alexia Santos;Comum;N1
+3;680;Alice Fonseca;Comum;N1
+4;601;Antonella Nogueira;Comum;N1
+5;2;Apollo Moura;Comum;N1
+6;8;Arthur Gabriel Nogueira;Comum;N1
+7;740;Benjamin Mendes;Operador;N2
+8;722;Benjamin Vasconcelos;Operador;N2
+9;734;Brayan Borges;Operador;N2
+10;564;Danilo Pacheco;Comum;N1
+11;628;Elisa Moura;Comum;N1
+12;168;Gabrielly Vieira;Administrador;N2
+13;4;Gael Pereira;Administrador;N2
+14;6;Isabela Jesus;Administrador;N2
+15;5;Juan Casa Grande;Administrador;N2
+16;635;Larissa Cirino;Administrador;N2
+17;159;Lavínia da Mata;Comum;N1
+18;629;Luiz Gustavo da Luz;Comum;N1
+19;604;Luiz Otávio Garcia;Comum;N1
+20;1;Manuela Almeida;Comum;N1
+21;90;Manuella Pereira;Operador;N2
+22;697;Maria Helena Azevedo;Operador;N2
+23;574;Maysa Vargas;Comum;N1
+24;177;Natália Silva;Comum;N1
+25;662;Pietra Melo;Comum;N1
+26;3;Stephany Siqueira;Comum;N1
+27;576;Theo Correia;Administrador;N2
+28;605;Théo Aparecida;Comum;N1
+29;699;Vitor Nunes;Administrador;N2
+30;600;Yago Nunes;Comum;N1

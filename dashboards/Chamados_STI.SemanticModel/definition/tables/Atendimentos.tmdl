@@ -1,0 +1,422 @@
+/// Fato: 1 linha por chamado (grão). Origem: data_warehouse/export/fato_atendimento.csv.
+table Atendimentos
+	lineageTag: ae8e52af-a1cf-5e4e-a317-fd52cb3ac496
+
+	/// Número de chamados abertos (após a remoção de testes e duplicados).
+	measure Chamados = COUNTROWS ( Atendimentos )
+		formatString: #,##0
+		displayFolder: 1. Volume
+		lineageTag: c7e0d6d5-6a51-55f7-abc1-c6a236034b1b
+
+	/// Chamados com situação Encerrado.
+	measure 'Chamados Encerrados' = CALCULATE ( [Chamados], 'Status'[Situação] = "Encerrado" )
+		formatString: #,##0
+		displayFolder: 1. Volume
+		lineageTag: 1765a0b0-dfc3-56ac-a1ef-3d0033c05e6d
+
+	/// Chamados ainda sem encerramento.
+	measure 'Chamados em Aberto' = CALCULATE ( [Chamados], 'Status'[Situação] = "Em aberto" )
+		formatString: #,##0
+		displayFolder: 1. Volume
+		lineageTag: 7a27ea1e-9f49-58c0-9b40-3b344f31ddb9
+
+	/// Chamados encerrados que tiveram reabertura.
+	measure 'Chamados Reabertos' = SUM ( Atendimentos[flag_reaberto] )
+		formatString: #,##0
+		displayFolder: 1. Volume
+		lineageTag: a66725ab-02e3-54ea-88cf-14e5f455b3e4
+
+	/// Dias úteis do calendário dentro do período coberto pelos dados.
+	measure 'Dias Úteis no Período' =
+			VAR _ini = CALCULATE ( MIN ( Atendimentos[Abertura] ), REMOVEFILTERS () )
+			VAR _fim = CALCULATE ( MAX ( Atendimentos[Abertura] ), REMOVEFILTERS () )
+			RETURN
+			    COUNTROWS (
+			        FILTER (
+			            Tempo,
+			            Tempo[Dia Útil] = 1
+			                && Tempo[Data] >= DATE ( YEAR ( _ini ), MONTH ( _ini ), DAY ( _ini ) )
+			                && Tempo[Data] <= DATE ( YEAR ( _fim ), MONTH ( _fim ), DAY ( _fim ) )
+			        )
+			    )
+		formatString: #,##0
+		displayFolder: 1. Volume
+		lineageTag: d43c8c77-8376-5a28-95e6-3fa335c6e192
+
+	/// Média de chamados abertos em dia útil, por dia útil (mesma regra da consulta SQL do DW).
+	measure 'Chamados por Dia Útil' = DIVIDE ( CALCULATE ( [Chamados], Tempo[Dia Útil] = 1 ), [Dias Úteis no Período] )
+		formatString: #,##0.00
+		displayFolder: 1. Volume
+		lineageTag: 299091ea-8340-5fad-9f03-70c359a783bb
+
+	/// Variação do volume em relação ao ano anterior.
+	measure 'Variação % vs Ano Anterior' =
+			VAR _ano = SELECTEDVALUE ( Tempo[Ano] )
+			VAR _anterior = CALCULATE ( [Chamados], REMOVEFILTERS ( Tempo ), Tempo[Ano] = _ano - 1 )
+			RETURN
+			    IF ( NOT ISBLANK ( _ano ) && _anterior > 0, DIVIDE ( [Chamados] - _anterior, _anterior ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 1. Volume
+		lineageTag: 5a649fcc-3181-5371-bd30-5507db2ce704
+
+	/// Encerrados dentro da meta de SLA do problema (tempo e meta em horas úteis) ÷ encerrados.
+	measure '% SLA Solução' = AVERAGE ( Atendimentos[flag_sla_ok] )
+		formatString: 0.0%
+		displayFolder: 2. KPIs
+		lineageTag: dd71eac1-b1bd-507b-8993-47c0250feb77
+
+	/// Encerrados cuja 1ª resposta ocorreu dentro da meta do problema ÷ encerrados (indicador complementar).
+	measure '% 1ª Resposta na Meta' = AVERAGE ( Atendimentos[flag_sla_resposta_ok] )
+		formatString: 0.0%
+		displayFolder: 2. KPIs
+		lineageTag: 9038cf41-c6e8-5a72-93ad-936724c543fc
+
+	/// Resolução no 1º contato: encerrados por 1 técnico, sem reabertura e sem troca de área ÷ encerrados.
+	measure FCR = AVERAGE ( Atendimentos[flag_fcr] )
+		formatString: 0.0%
+		displayFolder: 2. KPIs
+		lineageTag: e1d3eb2e-56d3-558e-9136-800c4b742896
+
+	/// Reabertos ÷ encerrados.
+	measure '% Reabertura' = AVERAGE ( Atendimentos[flag_reaberto] )
+		formatString: 0.0%
+		displayFolder: 2. KPIs
+		lineageTag: 1d946874-f338-51b9-9fa6-0fa6810a4261
+
+	/// Chamados com texto de solução preenchido.
+	measure '% Solução Informada' = AVERAGE ( Atendimentos[flag_solucao_informada] )
+		formatString: 0.0%
+		displayFolder: 2. KPIs
+		lineageTag: 7e5c29b4-a7fd-5829-930c-b2d11c405003
+
+	/// Tempo médio de atendimento em horas úteis (07h–18h, dias úteis), só encerrados.
+	measure 'TMA Útil (h)' = DIVIDE ( CALCULATE ( AVERAGE ( Atendimentos[tempo_atendimento_util_min] ), 'Status'[Situação] = "Encerrado" ), 60 )
+		formatString: #,##0.0
+		displayFolder: 3. Tempos
+		lineageTag: 0f23b7d9-3ba3-5785-a169-9c33cd41f406
+
+	/// Mediana do tempo de atendimento em horas úteis, só encerrados.
+	measure 'TMA Útil Mediana (h)' = DIVIDE ( CALCULATE ( MEDIAN ( Atendimentos[tempo_atendimento_util_min] ), 'Status'[Situação] = "Encerrado" ), 60 )
+		formatString: #,##0.0
+		displayFolder: 3. Tempos
+		lineageTag: f16108b4-726e-57b3-948f-e1cd28bb772c
+
+	/// Tempo médio de atendimento em horas corridas, só encerrados.
+	measure 'TMA Corrido (h)' = DIVIDE ( CALCULATE ( AVERAGE ( Atendimentos[tempo_atendimento_min] ), 'Status'[Situação] = "Encerrado" ), 60 )
+		formatString: #,##0.0
+		displayFolder: 3. Tempos
+		lineageTag: 8af53acd-9b6a-5d08-a07b-0086e53ca80d
+
+	/// Tempo médio até a 1ª resposta em horas úteis, só encerrados.
+	measure 'TMPR Útil (h)' = DIVIDE ( CALCULATE ( AVERAGE ( Atendimentos[tempo_1a_resposta_util_min] ), 'Status'[Situação] = "Encerrado" ), 60 )
+		formatString: #,##0.0
+		displayFolder: 3. Tempos
+		lineageTag: bfff081e-e225-512c-809c-0a4a52359c62
+
+	/// Mediana do tempo até a 1ª resposta, em minutos corridos, só encerrados.
+	measure 'TMPR Mediana (min)' = CALCULATE ( MEDIAN ( Atendimentos[tempo_1a_resposta_min] ), 'Status'[Situação] = "Encerrado" )
+		formatString: #,##0
+		displayFolder: 3. Tempos
+		lineageTag: fc258059-ed37-55f8-bd91-44fe8fd43128
+
+	/// Média de ocorrências registradas por chamado.
+	measure 'Interações por Chamado' = AVERAGE ( Atendimentos[qtd_interacoes] )
+		formatString: #,##0.0
+		displayFolder: 3. Tempos
+		lineageTag: d0eedda2-2ad5-5262-acfc-db75541714e8
+
+	/// Nome do prédio em foco (usado na dica de ferramenta do mapa).
+	measure 'Prédio Selecionado' = SELECTEDVALUE ( Local[Prédio], "Vários prédios" )
+		displayFolder: 4. Mapa
+		lineageTag: 05404c50-19b0-4595-b5b0-faed4c125c79
+
+	/// Posição horizontal da bolha no mapa; em branco se o prédio não tem chamados no filtro atual.
+	measure 'Posição X no Mapa' = IF ( NOT ISBLANK ( [Chamados] ), MAX ( Local[Mapa X] ) )
+		formatString: 0
+		displayFolder: 4. Mapa
+		lineageTag: ac62a973-9be4-49a7-a1d1-d3315e461843
+
+	/// Posição vertical da bolha no mapa; em branco se o prédio não tem chamados no filtro atual.
+	measure 'Posição Y no Mapa' = IF ( NOT ISBLANK ( [Chamados] ), MAX ( Local[Mapa Y] ) )
+		formatString: 0
+		displayFolder: 4. Mapa
+		lineageTag: 78186576-29d9-4d31-9574-02b1d64f8361
+
+	/// Chamados de prédios sem posição conhecida no mapa (ficam fora do visual do mapa).
+	measure 'Chamados sem Posição no Mapa' = CALCULATE ( [Chamados], Local[Área do Campus] = "Sem posição no mapa" ) + 0
+		formatString: #,##0
+		displayFolder: 4. Mapa
+		lineageTag: 4f7d45e7-caef-46f2-95a8-28c94d13504a
+
+	column 'ID Chamado'
+		dataType: int64
+		formatString: 0
+		lineageTag: a0e59d67-8410-54a9-b787-3eddb047c9e9
+		summarizeBy: none
+		sourceColumn: id_chamado
+
+		annotation SummarizationSetBy = User
+
+	column sk_data_abertura
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: ab5be61b-2d73-58c0-a156-edd9c41a444e
+		summarizeBy: none
+		sourceColumn: sk_data_abertura
+
+		annotation SummarizationSetBy = User
+
+	column sk_data_1a_resposta
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 66cccff9-cbd7-5a9f-910f-932b86ee21cd
+		summarizeBy: none
+		sourceColumn: sk_data_1a_resposta
+
+		annotation SummarizationSetBy = User
+
+	column sk_data_encerramento
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: f1dd1f1d-6086-57f1-b569-3dde1f6091cb
+		summarizeBy: none
+		sourceColumn: sk_data_encerramento
+
+		annotation SummarizationSetBy = User
+
+	column sk_categoria
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 6a5df3bf-2962-5c99-bf5f-c13da0a742bf
+		summarizeBy: none
+		sourceColumn: sk_categoria
+
+		annotation SummarizationSetBy = User
+
+	column sk_local
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 230ea35b-ecf9-5d67-9a4c-b06aad74bdf6
+		summarizeBy: none
+		sourceColumn: sk_local
+
+		annotation SummarizationSetBy = User
+
+	column sk_solicitante
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 79341abd-ff4a-58c6-8129-fd2c602b757d
+		summarizeBy: none
+		sourceColumn: sk_solicitante
+
+		annotation SummarizationSetBy = User
+
+	column sk_atendente
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 4469328d-efae-5fde-938f-72185a785a82
+		summarizeBy: none
+		sourceColumn: sk_atendente
+
+		annotation SummarizationSetBy = User
+
+	column sk_status
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: eadad011-9ccc-5d34-a7ae-dfde91f60bc6
+		summarizeBy: none
+		sourceColumn: sk_status
+
+		annotation SummarizationSetBy = User
+
+	column Abertura
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: 5aa2ddb8-0d4e-56ac-932a-fcd7d6ea76f5
+		summarizeBy: none
+		sourceColumn: dt_abertura
+
+		annotation SummarizationSetBy = User
+
+	column '1ª Resposta'
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: 14c08837-240a-5a8d-acf4-9f12dae0e33b
+		summarizeBy: none
+		sourceColumn: dt_1a_resposta
+
+		annotation SummarizationSetBy = User
+
+	column Encerramento
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: 9d40c91b-c28d-5ade-84d8-6b3a2c68f8f8
+		summarizeBy: none
+		sourceColumn: dt_encerramento
+
+		annotation SummarizationSetBy = User
+
+	column 'Hora de Abertura'
+		dataType: int64
+		formatString: 0
+		lineageTag: fb3deda6-973d-5129-bba1-75bd73e051ec
+		summarizeBy: none
+		sourceColumn: hora_abertura
+
+		annotation SummarizationSetBy = User
+
+	column qtd_chamados
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: dff23349-7414-518c-9ea2-c44c58bb25e5
+		summarizeBy: none
+		sourceColumn: qtd_chamados
+
+		annotation SummarizationSetBy = User
+
+	column qtd_interacoes
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 5143416f-347a-5862-bb0b-3b8c2a6b4c5a
+		summarizeBy: none
+		sourceColumn: qtd_interacoes
+
+		annotation SummarizationSetBy = User
+
+	column qtd_tecnicos
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 181dc661-8471-5258-8703-653dd7db4f69
+		summarizeBy: none
+		sourceColumn: qtd_tecnicos
+
+		annotation SummarizationSetBy = User
+
+	column tempo_1a_resposta_min
+		dataType: double
+		isHidden
+		lineageTag: d2941f84-5b65-560b-9981-792de4eba643
+		summarizeBy: none
+		sourceColumn: tempo_1a_resposta_min
+
+		annotation SummarizationSetBy = User
+
+	column tempo_1a_resposta_util_min
+		dataType: double
+		isHidden
+		lineageTag: 8af56561-4a11-5bbd-af38-376e7b32a76f
+		summarizeBy: none
+		sourceColumn: tempo_1a_resposta_util_min
+
+		annotation SummarizationSetBy = User
+
+	column tempo_atendimento_min
+		dataType: double
+		isHidden
+		lineageTag: 03d83541-4b94-5d34-a077-84fd6243390e
+		summarizeBy: none
+		sourceColumn: tempo_atendimento_min
+
+		annotation SummarizationSetBy = User
+
+	column tempo_atendimento_util_min
+		dataType: double
+		isHidden
+		lineageTag: 4c09ab9d-4902-5326-b7a9-1df202efdb77
+		summarizeBy: none
+		sourceColumn: tempo_atendimento_util_min
+
+		annotation SummarizationSetBy = User
+
+	column sla_meta_min
+		dataType: double
+		isHidden
+		lineageTag: 3ead911e-f436-51f9-a48c-04edefc53639
+		summarizeBy: none
+		sourceColumn: sla_meta_min
+
+		annotation SummarizationSetBy = User
+
+	column sla_meta_util_min
+		dataType: double
+		isHidden
+		lineageTag: 396140a9-6eab-5825-85a3-fb3f7f3e1a2a
+		summarizeBy: none
+		sourceColumn: sla_meta_util_min
+
+		annotation SummarizationSetBy = User
+
+	column flag_sla_ok
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: c67bea9c-fb54-5a5c-8a67-2a7ffb6cd2e2
+		summarizeBy: none
+		sourceColumn: flag_sla_ok
+
+		annotation SummarizationSetBy = User
+
+	column flag_sla_resposta_ok
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 1d4ea24f-f618-5358-91c7-b9955ecc12f3
+		summarizeBy: none
+		sourceColumn: flag_sla_resposta_ok
+
+		annotation SummarizationSetBy = User
+
+	column flag_reaberto
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 9e1f90ec-42d7-59e2-8560-6180d2a601d6
+		summarizeBy: none
+		sourceColumn: flag_reaberto
+
+		annotation SummarizationSetBy = User
+
+	column flag_fcr
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: cb7c4609-7dd6-5a41-b9ea-d03ac123feaa
+		summarizeBy: none
+		sourceColumn: flag_fcr
+
+		annotation SummarizationSetBy = User
+
+	column flag_solucao_informada
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: e3d8e304-883e-5d32-9b2c-50ef1d2b1e99
+		summarizeBy: none
+		sourceColumn: flag_solucao_informada
+
+		annotation SummarizationSetBy = User
+
+	partition Atendimentos = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "fato_atendimento.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    NomesLimpos = Table.TransformColumnNames(Cabecalhos, each Text.Trim(Text.Replace(_, Character.FromNumber(65279), ""))),
+				    Vazios = Table.TransformColumns(NomesLimpos, {}, each if _ = "" then null else _),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"id_chamado", Int64.Type}, {"sk_data_abertura", Int64.Type}, {"sk_data_1a_resposta", Int64.Type}, {"sk_data_encerramento", Int64.Type}, {"sk_categoria", Int64.Type}, {"sk_local", Int64.Type}, {"sk_solicitante", Int64.Type}, {"sk_atendente", Int64.Type}, {"sk_status", Int64.Type}, {"dt_abertura", type datetime}, {"dt_1a_resposta", type datetime}, {"dt_encerramento", type datetime}, {"hora_abertura", Int64.Type}, {"qtd_chamados", Int64.Type}, {"qtd_interacoes", Int64.Type}, {"qtd_tecnicos", Int64.Type}, {"tempo_1a_resposta_min", type number}, {"tempo_1a_resposta_util_min", type number}, {"tempo_atendimento_min", type number}, {"tempo_atendimento_util_min", type number}, {"sla_meta_min", type number}, {"sla_meta_util_min", type number}, {"flag_sla_ok", Int64.Type}, {"flag_sla_resposta_ok", Int64.Type}, {"flag_reaberto", Int64.Type}, {"flag_fcr", Int64.Type}, {"flag_solucao_informada", Int64.Type}}, "pt-BR")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

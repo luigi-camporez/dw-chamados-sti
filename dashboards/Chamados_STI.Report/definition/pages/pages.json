@@ -1,0 +1,15 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "p01_visao_geral",
+    "p02_demanda",
+    "p03_sla",
+    "p04_equipe",
+    "p05_solicitantes",
+    "p08_mapa_campus",
+    "p06_qualidade",
+    "p07_resultados",
+    "p09_dica_predio"
+  ],
+  "activePageName": "p01_visao_geral"
+}

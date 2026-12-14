@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Gerados pelo ETL a cada execução
+etl/logs/
+data_warehouse/staging/
+
+# Power BI (estado local)
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

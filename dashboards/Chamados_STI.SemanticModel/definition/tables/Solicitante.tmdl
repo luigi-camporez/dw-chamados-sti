@@ -1,0 +1,94 @@
+/// Dimensão Solicitante: Centro › Setor › Usuário.
+table Solicitante
+	lineageTag: 746515f3-654b-55d1-93b6-f0369e3d38a2
+
+	column sk_solicitante
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 879bface-99d2-51a5-86e7-3692e1cedbd3
+		summarizeBy: none
+		sourceColumn: sk_solicitante
+
+		annotation SummarizationSetBy = User
+
+	column 'ID Usuário'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 1f53bfbf-0857-5a4b-864d-f5233277cc53
+		summarizeBy: none
+		sourceColumn: id_usuario
+
+		annotation SummarizationSetBy = User
+
+	column 'Usuário'
+		dataType: string
+		lineageTag: e61cdb6e-e88e-5d2e-bafc-246ef700e3dc
+		summarizeBy: none
+		sourceColumn: usuario
+
+		annotation SummarizationSetBy = User
+
+	column 'Perfil do Usuário'
+		dataType: string
+		lineageTag: bf934bec-7f2f-5fbf-befb-5985d35a1e38
+		summarizeBy: none
+		sourceColumn: perfil_usuario
+
+		annotation SummarizationSetBy = User
+
+	column 'ID Setor'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: b379d0e4-1b79-5ab0-9de3-393413636f07
+		summarizeBy: none
+		sourceColumn: id_setor
+
+		annotation SummarizationSetBy = User
+
+	column Setor
+		dataType: string
+		lineageTag: e1ca131b-64f2-5dd3-aa24-c036dfb5c5f8
+		summarizeBy: none
+		sourceColumn: setor
+
+		annotation SummarizationSetBy = User
+
+	column Centro
+		dataType: string
+		lineageTag: befa6040-d619-5a9a-9940-f7100fab86de
+		summarizeBy: none
+		sourceColumn: centro
+
+		annotation SummarizationSetBy = User
+
+	hierarchy 'Centro › Setor › Usuário'
+		lineageTag: acf63c43-b03e-568a-ba4c-e6f78609be3c
+
+		level Centro
+			lineageTag: 8632f264-880b-5be5-a6d9-258f7418d660
+			column: Centro
+
+		level Setor
+			lineageTag: dc4dc62c-1819-5638-b6cd-d4607bad1a8a
+			column: Setor
+
+		level 'Usuário'
+			lineageTag: ad0ee376-916e-56e6-a248-e18da7969f01
+			column: 'Usuário'
+
+	partition Solicitante = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dim_solicitante.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    NomesLimpos = Table.TransformColumnNames(Cabecalhos, each Text.Trim(Text.Replace(_, Character.FromNumber(65279), ""))),
+				    Vazios = Table.TransformColumns(NomesLimpos, {}, each if _ = "" then null else _),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"sk_solicitante", Int64.Type}, {"id_usuario", Int64.Type}, {"usuario", type text}, {"perfil_usuario", type text}, {"id_setor", Int64.Type}, {"setor", type text}, {"centro", type text}}, "pt-BR")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

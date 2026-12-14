@@ -1,0 +1,11 @@
+﻿sk_status;id_status;status;situacao;flag_final
+-1;;Não informado;Não informado;
+1;1;Aguardando atendimento;Em aberto;0
+2;2;Em atendimento;Em aberto;0
+3;3;Encerrado;Encerrado;1
+4;4;Cancelado;Cancelado;1
+5;5;Agendado;Em aberto;0
+6;6;Aguardando feedback;Em aberto;0
+7;7;Encaminhado à lenatec;Em aberto;0
+8;8;Avaliação do Supervisor;Em aberto;0
+9;9;Não Solucionados;Não solucionado;1

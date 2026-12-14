@@ -1,0 +1,89 @@
+/// Dimensão Categoria: Área › Problema, prioridade e meta de SLA.
+table Categoria
+	lineageTag: 30d24bd7-5d9b-5dc2-9bd5-d230ad2e0a1f
+
+	column sk_categoria
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 375f7ea2-9ad6-554b-a749-bb6c43364894
+		summarizeBy: none
+		sourceColumn: sk_categoria
+
+		annotation SummarizationSetBy = User
+
+	column 'ID Problema'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 4dbbb853-6dac-5e56-9a61-5270a9d816f5
+		summarizeBy: none
+		sourceColumn: id_problema
+
+		annotation SummarizationSetBy = User
+
+	column Problema
+		dataType: string
+		lineageTag: f6dd1824-7d6c-5ea5-8f45-c235071b25d4
+		summarizeBy: none
+		sourceColumn: problema
+
+		annotation SummarizationSetBy = User
+
+	column 'Área'
+		dataType: string
+		lineageTag: 4b055730-6fc0-5bdd-8681-fa4b2ca2b047
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = User
+
+	column Prioridade
+		dataType: string
+		lineageTag: 08dcdf37-735d-575a-825b-55a244613e09
+		summarizeBy: none
+		sourceColumn: prioridade
+
+		annotation SummarizationSetBy = User
+
+	column 'Meta SLA (min)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 77e85796-3e67-515d-a9b9-61232999e6b1
+		summarizeBy: none
+		sourceColumn: sla_minutos
+
+		annotation SummarizationSetBy = User
+
+	column 'Meta SLA'
+		dataType: string
+		lineageTag: 2346f4af-bd5e-5445-9e14-1b1de934dfa5
+		summarizeBy: none
+		sourceColumn: sla_descricao
+
+		annotation SummarizationSetBy = User
+
+	hierarchy 'Área › Problema'
+		lineageTag: b5f824d2-5f17-5381-bfd5-c575c13879ca
+
+		level 'Área'
+			lineageTag: 14d9fb56-5ffb-55f5-8f03-564099409a2a
+			column: 'Área'
+
+		level Problema
+			lineageTag: 8ab1ec9b-ef4a-5957-8f39-57323ddc700e
+			column: Problema
+
+	partition Categoria = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dim_categoria.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    NomesLimpos = Table.TransformColumnNames(Cabecalhos, each Text.Trim(Text.Replace(_, Character.FromNumber(65279), ""))),
+				    Vazios = Table.TransformColumns(NomesLimpos, {}, each if _ = "" then null else _),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"sk_categoria", Int64.Type}, {"id_problema", Int64.Type}, {"problema", type text}, {"area", type text}, {"prioridade", type text}, {"sla_minutos", Int64.Type}, {"sla_descricao", type text}}, "pt-BR")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,33 @@
+relationship d03e99f4-2e27-5b84-90f4-ab46b6f2c8b4
+	fromColumn: Atendimentos.sk_data_abertura
+	toColumn: Tempo.sk_tempo
+
+relationship ecd6ec83-3678-598b-83d9-39955019e9dc
+	isActive: false
+	fromColumn: Atendimentos.sk_data_1a_resposta
+	toColumn: Tempo.sk_tempo
+
+relationship 8b7ee36e-ded5-51c6-84ba-a877cf40cf00
+	isActive: false
+	fromColumn: Atendimentos.sk_data_encerramento
+	toColumn: Tempo.sk_tempo
+
+relationship 3f56c614-bb85-5ea3-a518-b8bf2c7ae2e5
+	fromColumn: Atendimentos.sk_categoria
+	toColumn: Categoria.sk_categoria
+
+relationship 50d8d9f8-2a8a-589f-a34a-0253b8acc9ae
+	fromColumn: Atendimentos.sk_local
+	toColumn: Local.sk_local
+
+relationship 52e512de-7cfe-5560-9dee-383ea77f3c89
+	fromColumn: Atendimentos.sk_solicitante
+	toColumn: Solicitante.sk_solicitante
+
+relationship 491fc2ca-6eb1-536f-a32e-a7d118863c7f
+	fromColumn: Atendimentos.sk_atendente
+	toColumn: Atendente.sk_atendente
+
+relationship 710dd8c6-f083-528c-822a-d12ba0100159
+	fromColumn: Atendimentos.sk_status
+	toColumn: Status.sk_status

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Chamados_STI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4021adcb-29ee-50ee-a265-ff2d64fcfd92"
+  }
+}

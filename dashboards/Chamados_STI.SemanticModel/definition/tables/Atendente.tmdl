@@ -1,0 +1,72 @@
+/// Dimensão Atendente: Nível › Técnico.
+table Atendente
+	lineageTag: 24083f2f-0194-5d31-9fbe-9f7b0603e77f
+
+	column sk_atendente
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 296b9168-5145-5216-8f7a-98e189421aa2
+		summarizeBy: none
+		sourceColumn: sk_atendente
+
+		annotation SummarizationSetBy = User
+
+	column 'ID Técnico'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 464ee30a-4cd8-587e-865b-5ff9074ec2b6
+		summarizeBy: none
+		sourceColumn: id_usuario
+
+		annotation SummarizationSetBy = User
+
+	column 'Técnico'
+		dataType: string
+		lineageTag: 3d76b660-5498-5583-bed5-0f2046522a30
+		summarizeBy: none
+		sourceColumn: tecnico
+
+		annotation SummarizationSetBy = User
+
+	column 'Perfil no Sistema'
+		dataType: string
+		lineageTag: f015ad05-5182-532f-af70-c3ac598e795f
+		summarizeBy: none
+		sourceColumn: perfil_sistema
+
+		annotation SummarizationSetBy = User
+
+	column 'Nível'
+		dataType: string
+		lineageTag: 5d248a2c-aab7-54de-b734-20c69c734665
+		summarizeBy: none
+		sourceColumn: nivel
+
+		annotation SummarizationSetBy = User
+
+	hierarchy 'Nível › Técnico'
+		lineageTag: 35d5dd37-c2b8-592b-8f8c-61a30fb6d68d
+
+		level 'Nível'
+			lineageTag: 29ac9140-a7d9-532a-9f8e-861244b85253
+			column: 'Nível'
+
+		level 'Técnico'
+			lineageTag: 467f0cbb-997c-5027-807c-37ff6f3ecd97
+			column: 'Técnico'
+
+	partition Atendente = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dim_atendente.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    NomesLimpos = Table.TransformColumnNames(Cabecalhos, each Text.Trim(Text.Replace(_, Character.FromNumber(65279), ""))),
+				    Vazios = Table.TransformColumns(NomesLimpos, {}, each if _ = "" then null else _),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"sk_atendente", Int64.Type}, {"id_usuario", Int64.Type}, {"tecnico", type text}, {"perfil_sistema", type text}, {"nivel", type text}}, "pt-BR")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
